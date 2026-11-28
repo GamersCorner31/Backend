@@ -1,5 +1,135 @@
 [
   {
+    "appname": "NEY Akort Programı",
+    "appdev": "Ubenu",
+    "appprice": "$7.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/lwe7rpvApJ2rHgNHtD3V07u5v90TCuFOJI1AcuJFKaz-p9r4miOsnPzic6IAamcAWmb81IGg__edWEThe3pw1Ujeon2oRLHS70wAi9Bb2YD23eD0=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.ney.akort.tuner"
+  },
+  {
+    "appname": "Mahjong Tiles Sort",
+    "appdev": "Gamezilla",
+    "appprice": "$0.49",
+    "apprating": "0.0",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/8Jef7qCY8CvOgsbqPESWkKw0nDcUj43IHScX1s6YbVSs_s7ushSgISsyK5OrYcMAGI_IacecdKcpvXELzCNvVisHmpHKGR84aI4UiPBr2YcBkPY=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gamezilla.mahjongtiles.sort"
+  },
+  {
+    "appname": "Neon Terminal Watch Face",
+    "appdev": "LinkT",
+    "appprice": "$1.49",
+    "apprating": "4.0",
+    "appdownloads": "500",
+    "appurl": "https://lh3.googleusercontent.com/gGHzaciYJJktx3a5z0ABRLFvuEKRyDmamK6ZJmi-11DnskKFXZzERp9ZXdw3h5Qe7YNNfL-uOG8KPvngWVgJyqplBtJlRgAapR-4x9kQnskihKo=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.linkt.alert"
+  },
+  {
+    "appname": "Stroll Season Watch Face",
+    "appdev": "LinkT",
+    "appprice": "$0.99",
+    "apprating": "4.8",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/07a54xwswPVmyLf49OvAhJgdAzSsdlG0NVA0hc0JcEQHwixYuSfz37aNMiyyl2CSr8W4ja8mWsAZd-UJNxPEfJvtyVY38oK5MuzZLCqSzr055q1d=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.linkt.stroll"
+  },
+  {
+    "appname": "Tock",
+    "appdev": "LinkT",
+    "appprice": "$0.49",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/0AFn-BDhc8MAy5CEpJvAXp-Mcze5QEu-NjABD3aZjENzL-dB8bSm4kiBza0NTd_x-s18qJG-9sFBdAyZSVIWf-4wWdSnJgx0jLteHZ1KiBCuiEI=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.linkt.clock"
+  },
+  {
+    "appname": "HD Wallpapers Gallery",
+    "appdev": "Neelam Govind Bhanushali",
+    "appprice": "$0.99",
+    "apprating": "3.9",
+    "appdownloads": "50K",
+    "appurl": "https://lh3.googleusercontent.com/KFO_fJgRmyriyrDNcRQwtBOY_ztyaNw_1smhKcjSNjgXjXxxtdLIMQQvgDERoUYha-dXrtY5d0Gtsr6sVtigTzHDuqSOYmsFKBq1=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.light.wallpapergallery"
+  },
+  {
+    "appname": "Fry Words 2",
+    "appdev": "November31",
+    "appprice": "$1.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/H7s7oCQskjPdIlvvXLF6bVt8PTvb9EFOC3cbZLd7U2eyrUhBd3PJ8-sRwFBGBGFAnHbWsjuvVwUDirbMt8bxEbfyjoKCQRmLzQw=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.november31.fry_words_2Full"
+  },
+  {
+    "appname": "Math Flash Cards",
+    "appdev": "November31",
+    "appprice": "$1.99",
+    "apprating": "4.1",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/sG3KKVF_OQoG1Hc9E70lizqskr_AkHHnxZ8Vsa7w-aKcfDpVnoDbpS-ZtJObQLLg9Q8W6Ea0PXIOp3FgZURgj51cGz1t-T6Xqqay=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.november31.mathflashcardsFull"
+  },
+  {
+    "appname": "Sight Words",
+    "appdev": "November31",
+    "appprice": "$1.99",
+    "apprating": "3.8",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/eESg0466hNX1sdtle2DSoFRaZ1oXTHFHIujXde3032Mi-sHljGYMa5vUCxUv4nyGv-oTtFxY046E6D8D812PUpTMYWH5epSGSL7t=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.november31.sight_wordsFull"
+  },
+  {
+    "appname": "Fry Words",
+    "appdev": "November31",
+    "appprice": "$1.99",
+    "apprating": "4.2",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/JZnchyI0xfHdK_hxKSonahHXDy8nUEAZMzpa-GuhEf1hbLXWsRxURWlY4Sl5O-VRQpO6E__xMvY-TaVFjHsBcxFadPWcYC1rMg=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.november31.fry_wordsFull"
+  },
+  {
+    "appname": "ML2U 322c Watch Face",
+    "appdev": "ML2U",
+    "appprice": "$1.49",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/2cTa-B-bSx-rlAbrj6BJ6BlDW1A_Jw-3OXABgidIT-3huN68GXwY13cHqpSPdxOd2IZxJJMOcbz3HV6oQ0BRC5vPRU1O8fwrHXgiqaw8cQWElW8_=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u322c"
+  },
+  {
+    "appname": "The Lonely Hacker",
+    "appdev": "The Lonely Developer Studios - Spain",
+    "appprice": "$2.99",
+    "apprating": "4.1",
+    "appdownloads": "1M",
+    "appurl": "https://lh3.googleusercontent.com/erfP9QLf0-7zQSM2m1uCUcGJs2UL5Q1zcSbnShBeN1WtK3X0PsH4mc-wekIA8iyG1-QZCtTfTGYMhF71RRZeQsJEr0MyDseQIysK=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.TheLonelyDeveloper.TheLonelyHacker"
+  },
+  {
+    "appname": "Grow Heroes VIP : Idle Rpg",
+    "appdev": "pixelstar",
+    "appprice": "$1.99",
+    "apprating": "4.0",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/oM54GcoxzgadiIJa4JATt0DBnWvA5loQy7zhgLWDS1Kx7r7z65kTp3saJzv_-soknvoFT7pVPOqA-IwORZKsinZFwlY95LNmmhvk=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pixelstar.GrowHerosVIP"
+  },
+  {
     "appname": "Wildlife Zoo VR 2",
     "appdev": "Studio 87 International",
     "appprice": "$0.99",
@@ -268,135 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/9IjV-N3_1d5FMvkXAoUZdo_r6zTRY4xnYXm2OCqkDNgUGW62Q89impmjHT4NRGv2TOuERiOlfaKsFE3gI4gaxXIltG8gRwOrt0U=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=it.rortos.realflightsimulator"
-  },
-  {
-    "appname": "Eco inc. Save the Earth",
-    "appdev": "GameFirst",
-    "appprice": "$0.99",
-    "apprating": "4.0",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/Q6MNLqIYy9E14t1b5yfKdtGGAYKuMHte95sCGdWfzDzaC7s5pGEKYw5MGwgil2TsMtahlyUvL3D_JoHbyT_We0C-w1vMtkxw37Q=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gamefirst.savetheearth"
-  },
-  {
-    "appname": "ZKin Watch Crushing Dual Mode",
-    "appdev": "ZKin",
-    "appprice": "$2.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/kv3lA7nfP2HysbX5cE9147Qh-poTdS0H8pe8VdkdREc_jwlrxLcToeDKk2_Th6ruxUmc-CXx32jujPvrA6BQtAQFgn4JImEVWEqSoVQEfQGGXXW3Ew=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.CrushingDualMode"
-  },
-  {
-    "appname": "App Locker: Secure Apps",
-    "appdev": "Neelam Govind Bhanushali",
-    "appprice": "$0.99",
-    "apprating": "3.8",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/lEHslF02nNN6I8yJ10rE03dY9slXyBcX3BbB5pEI_4AQb_GP1bxitkqJmFNQ_JV4-mlFFonoKFAx_it5joYk9SnR8sYlZ6tYLzynR8FvGMBwytAf=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.bhanu.simpleapplocker"
-  },
-  {
-    "appname": "Contacts Widget - Speed Dial",
-    "appdev": "Neelam Govind Bhanushali",
-    "appprice": "$0.99",
-    "apprating": "4.1",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/2d-sboX-BecEdr8u59BMShnLTdmbIuERXq5nKx9a96NdYM1GPSbUatW_8LwlCO3Cf98B9EZXZ61M7vRWyAwg4a5vwfNYXedtvFk=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.light.contactswidget"
-  },
-  {
-    "appname": "Crosswords Word Fill PRO",
-    "appdev": "LittleBigPlay",
-    "appprice": "$0.49",
-    "apprating": "4.3",
-    "appdownloads": "50K",
-    "appurl": "https://lh3.googleusercontent.com/27JQeTA42HLsYIyVLoBpFl8DCZaba9YVy2hgCAiH6Fqm1jDScnVywC0FCPlD2WiPfZ8eZD8ONaxPBRm0AswqV0nAnPOLCXHwogA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.crosswordspro"
-  },
-  {
-    "appname": "Passport Photo: ID Photo Print",
-    "appdev": "TAPUNIVERSE",
-    "appprice": "$4.99",
-    "apprating": "4.8",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/2s0D97Ox8OG91eIETbJlJi3YJyEBhKVSpR2JaOT_Iisi-_bInERNJBzg_Ar88uVyVAv5SBIpQsPGw_nzrwd3vDwTs4gNfcjkL98Zg-TF2yr4-5uUyg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.tapuniverse.passportphoto"
-  },
-  {
-    "appname": "Last Survivor: Survival Pro",
-    "appdev": "Gem Jam",
-    "appprice": "$0.99",
-    "apprating": "3.9",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/6nvFR0-0jIpO_YIhJxjFUYxMt01Vu4CCTA7n6_RcfjlccYQ0ZiHbS31fxCZbti8W3_PrlWG1PFBTCqM5MhaoRU_tIhe42yznibQkIpe4ZcmIuY_MxA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gemjam.last.survivor.zombie.survival.games.apocalypse.rpg.open.world.adventure.action.shooting.pro"
-  },
-  {
-    "appname": "Falltopia Plus: Epic Space RPG",
-    "appdev": "Pusilung",
-    "appprice": "$0.99",
-    "apprating": "3.6",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/XTPsiDHGqbEfSPRmxNSr7egsNWsGgqI6Z_OlHHVsyY3RSGB7s7jqMmJxAPL34kQmsEn6-PWJ8zMrkcm94F95V2q5DeXr8JjkSCUrwXNr95sxRkl_=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.thp013.idle.space.shooter.rpg"
-  },
-  {
-    "appname": "Guardian War: Ultimate Edition",
-    "appdev": "Putaleng",
-    "appprice": "$0.99",
-    "apprating": "4.0",
-    "appdownloads": "500K",
-    "appurl": "https://lh3.googleusercontent.com/eoQ8wgoIxnh3OeiX5DtMRyC9GTNoOBmtvjuh_qBiIeIlEiB_e_1YknU_7GWMnhmCMqIsnWULfeZH4qbG5kc9DjkqJTbB8bEn48NXTS6_G5YnRLh7vA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.zitga.guardian.war.premium.action.rpg.adventure.games"
-  },
-  {
-    "appname": "Zombie Age 3 Premium: Survival",
-    "appdev": "DOAN Tuan Anh",
-    "appprice": "$0.99",
-    "apprating": "4.5",
-    "appdownloads": "5M",
-    "appurl": "https://lh3.googleusercontent.com/NOnL4-eW5vwyw61vwwyxgTYksUJXNX7lie1wNoW4QFVxuxU8geLmnauwNeswMoPvws3jpKY0s938asplc2Nc94B7NuraUCuzt0Y=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.redantz.game.za3p"
-  },
-  {
-    "appname": "Health Dx: Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.99",
-    "apprating": "4.4",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/b--GFj373F_SwmU4sAd8cpqcpXDToqZHBjoAyJuEpGRkC4QP4I9d5YLQ4wJsuFQ9KJQEX8cfelTaq064dL78-xIg6G-cWrBGBPMIHiYZ7oZM12cp=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfhealthd"
-  },
-  {
-    "appname": "Fit TWO Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.79",
-    "apprating": "4.5",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/IqYPM12CvzG9vj2y_uAJ5hQsI-ezNYRTaDDTvf_Htn-JYhYKUQHUD_knQ8aktGBAetXbVchkQoHwsROTXEM5Ilo1oKnr_RzJmu5ViqY3twBaRtpL=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awffittwo"
-  },
-  {
-    "appname": "APTV: IPTV Smarters Player PRO",
-    "appdev": "BRILIC MEDIA",
-    "appprice": "$9.99",
-    "apprating": "4.6",
-    "appdownloads": "50K",
-    "appurl": "https://lh3.googleusercontent.com/LZvVgEerPuSHlVCZ2pRkDLwuAPA1SoLgtCNIC1HVagbKAo35PHmd3lEqi5ozmH4xFXEOxAOOLi328Cst7yi2f-9wpIVgOaOBhiCPDXIGO_qvSrI=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=extreme.player.iptv.smart.xciptv.xtream.m3u.live.tv.channels.app"
   }
 ]
