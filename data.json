@@ -1,5 +1,15 @@
 [
   {
+    "appname": "Mix Alchemy",
+    "appdev": "Manja Studio",
+    "appprice": "$0.49",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/mEuf3VO6Vf40oMgIO0VtyeLu9WdH18pKJWlEGHN8gPjhb36aDA2Cnpma6OWfJ8PUp6ub2aKN6kOxjaIStZEP2jpx6e9CJonl_c3FV1oAeWftpiMW=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=studio.manja.mixalchemy"
+  },
+  {
     "appname": "VPN Pro - Secure VPN Premium",
     "appdev": "AZTTY LLC",
     "appprice": "$4.99",
@@ -388,15 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/SnWvqnSlYlyLYLFnui6vyY45NOsupa69JG1M2cOfUu-5fu6vBm6DJ6pZNx8IhZJM8Gn7TwLF88JXX6Ms7B8YdKpWRne2KFTtpO7UWpERYDbziVFuHA=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfhealthface"
-  },
-  {
-    "appname": "n-Digital 2: Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.49",
-    "apprating": "4.5",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/T8PwZSO8a2QLHhthqtxRw-4mRO5GBEq2P5-_RMbCJnkwNcI49ZQFxN7fOM9A9C0HhYs-1SBKQXWkQ0fW0OVgu1KTyvU-qS04-c6rLtRWJ6dlSObg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfnewdigital2"
   }
 ]
