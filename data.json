@@ -1,5 +1,15 @@
 [
   {
+    "appname": "CoinZ: Money Games for Kids",
+    "appdev": "KidZ Zone",
+    "appprice": "$1.89",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/xWNf3Arli9RubniT1keOFrXXK1V6_fm7qge_WPWuyp34AUZFldCSeL697vTPyRP_7cp99tHKsI6KH3hk5nlbE47pn00sxm8PO165uDSDgMnuNdCk=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.kidzzone.coinz"
+  },
+  {
     "appname": "Varwil Pink - Icon Pack",
     "appdev": "Panoto Gomo",
     "appprice": "$0.99",
@@ -388,15 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/Cd-h1yQMdY50HFaW7sFqr5c045vGEHxGJNVcCWpT92O3Qlk-PwHEG9MXWMpDmiZqeCyJ0Fd64lrA-eyW7rBAnhibzp62xjKeiiZL88N9_cEOFcb9=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfpolar"
-  },
-  {
-    "appname": "Health: Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$0.99",
-    "apprating": "4.9",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/SnWvqnSlYlyLYLFnui6vyY45NOsupa69JG1M2cOfUu-5fu6vBm6DJ6pZNx8IhZJM8Gn7TwLF88JXX6Ms7B8YdKpWRne2KFTtpO7UWpERYDbziVFuHA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfhealthface"
   }
 ]
