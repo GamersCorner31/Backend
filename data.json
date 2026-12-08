@@ -1,5 +1,45 @@
 [
   {
+    "appname": "Crazy Sand - Live Wallpaper",
+    "appdev": "DotCode Apps",
+    "appprice": "$5.49",
+    "apprating": "4.7",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/6xuJMysd6kRian_7fG2BhVcFKoKUyhMAn8iS6RrPPdoUdjUEtjAF54PN2TGofFK8YUp_pE_GqH7se54IJXUeXpTpbeQ9urUL81tEYakUNsTuhcfY=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=cdev.sand"
+  },
+  {
+    "appname": "iSlip: Notes That Auto Expire",
+    "appdev": "Dowble",
+    "appprice": "$1.89",
+    "apprating": "0.0",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/hDEccE3lKjA1VRo7WaJXpwGfE9HljluE9uuZX_BMWyPQZQflVIbWbiF6v0Pm8ZBNje3RIC0wYPW8hULfuVpkF4XFbukPYb6_jgk=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.ram.chocolate.pamarthy"
+  },
+  {
+    "appname": "Cartoon Craft",
+    "appdev": "Studio NAP",
+    "appprice": "$4.59",
+    "apprating": "4.3",
+    "appdownloads": "1M",
+    "appurl": "https://lh3.googleusercontent.com/SOchygwFypesfENLYUKkAD8392y7sE8nHyd5puQuK-LuYgcrhmOnHA4XmY5Dwque_ZGUnPgFqGZg8xy3zp6tM4UDE7YpgDmRG5I=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.magmon.cartooncraft"
+  },
+  {
+    "appname": "Live or Die: Survival Pro",
+    "appdev": "Not Found Games",
+    "appprice": "$0.99",
+    "apprating": "4.3",
+    "appdownloads": "10M",
+    "appurl": "https://lh3.googleusercontent.com/n6CRx6XZjzzTBoaaO5KqR8enKz7qh_aIvVPpaMk_w40gckvljXoKUABQfcJktbL_v6oQOYlKpzOUNLNXlQpZ5MdgEv7l8gIlj60=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro"
+  },
+  {
     "appname": "CoinZ: Money Games for Kids",
     "appdev": "KidZ Zone",
     "appprice": "$1.89",
@@ -358,45 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/ihFqVZwAPbksaG4f0WW8K8SDI5LBa8nMibr8DZJjB-k03XyLnwGjXfrCrK07iiVKemXzE3Lo3fzLTI2eqjzzVKuIR3V1m4FjoVhsxMpBLwBhzHcaDQ=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.darkyellow"
-  },
-  {
-    "appname": "Yellowdiant - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.3",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/1pWRfUEOFzeyuE1psmh4o5Le4a9pans_WzRvmqXdfUOlMvPzsMmJPDX0HkOxFqVsIPCgyoRQLk4QSXW6dHEBDGEzy_mrcUC_vWEeml5LjcZTkirSjQ=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.bdyellow"
-  },
-  {
-    "appname": "Gradia - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.6",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/WH_QJnWEoNCdg_MUe2cWf7X3lM7cAdCdalNzknUuttK1l1rZ_f8DXP879cEr8IP3ht9xydw8EKAOLlfFPuYG2FjBakbWXez2AiaMWD4HUo8Nx7T2=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.theme.iconpack.gradia"
-  },
-  {
-    "appname": "Crush the Jelly",
-    "appdev": "UnknownProjectX",
-    "appprice": "$0.19",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/ZOIL5dZ4iXgvchBZcCG48OVVX2L6Q1kUzo_P56EqE12J86ODK02p6wR82R6TPnhylLFWi2LQ-Opn3VmAuj-X_b9wQxOKcnceAhACM51Zyq_iM-B6=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.unknownprojectx.popjelly.r"
-  },
-  {
-    "appname": "Polar Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.79",
-    "apprating": "4.6",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/Cd-h1yQMdY50HFaW7sFqr5c045vGEHxGJNVcCWpT92O3Qlk-PwHEG9MXWMpDmiZqeCyJ0Fd64lrA-eyW7rBAnhibzp62xjKeiiZL88N9_cEOFcb9=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfpolar"
   }
 ]
