@@ -1,5 +1,205 @@
 [
   {
+    "appname": "Quick Volume Control: Sidebar",
+    "appdev": "Neelam Govind Bhanushali",
+    "appprice": "$0.99",
+    "apprating": "4.1",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/kIootZOOW4IXAXAmKTQejFEZdkkO2oNUIY_cNmIH7EoBjS8vw-6kRwNUV92frPkSgFzcG07cpD_y_g0Mio2rPZrdiGZ9iDMGdwM=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.light.volumecontrolnotificationbar"
+  },
+  {
+    "appname": "TRON Dark: Watch face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.49",
+    "apprating": "4.2",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/dr-TBoGGdlHAvbcxX961KAkpIrlXkCGEX1-yMQ5ECiqdQQfgy6HPNnqNo9cvBSGgmblPvmHArzvudokbs6w-QfcmcpuC-bYcF2vKd2FV3qyJFGns=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awftrondark"
+  },
+  {
+    "appname": "Samak Blue - Icon Pack",
+    "appdev": "Panoto Gomo",
+    "appprice": "$0.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/ncUZTxlIDQ0NkYdfLnfsgWpeEgCu3JU4fvZR6iPhnckvBOkgb9nhDsKMX06zFzT71SujDomu4MwSG0mwnpvAKanp4hsKojhnby_0nKVNPh14pp43=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.blueblack"
+  },
+  {
+    "appname": "[365fun] Fortress2",
+    "appdev": "wind",
+    "appprice": "$0.99",
+    "apprating": "3.6",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/S1pTaU8_Yj1W_B3sX4LDOd6sNCkDk1T7I3thA4yFUBspTnDycXvHC6W16QvQSWX9lUPCEdUAuNmh5nFOWmIohlN0RBmO5CatnhKUXXzLwynChPPh6g=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.Fortress2"
+  },
+  {
+    "appname": "FASTAR VIP - Rhythm Game",
+    "appdev": "NextDoors",
+    "appprice": "$0.99",
+    "apprating": "3.7",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/cCj89g7agAt5yPiHLQp0hh9UU2nvZ-24SSRuuAC5cz3OrJOcwpVJ4giYk9378KfDWDxLhdfEudxuOQB_g9lK0kbDb4igQfrwOw=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=me.nextdoors.fastarvip"
+  },
+  {
+    "appname": "Blue - Icon Pack",
+    "appdev": "Panoto Gomo",
+    "appprice": "$0.99",
+    "apprating": "4.4",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/Y_ISX_bh-VG3Y4nweNBZPcMYB5U1YSizyX6PNlxT0gkfYWBR5SqHwSPLLcTAEKtZ7HYDdfbjbsYMvF76UuTiIDNJfJGlAjWAzJRiyItL2Mrj2y2L=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.blue"
+  },
+  {
+    "appname": "[365fun] Hamburger King",
+    "appdev": "wind",
+    "appprice": "$1.10",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/_wX3rNlDe7iHmj-SyJpVXOdwvvyH3-2kuuNwTjQqsRLu6eQU1wyKvr5q9wuHpC-D0no6JfMAL5JWZG-5kyYKlXyuFp22Do82D8oerVFFZ5THW2abfQ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.hamburgerking"
+  },
+  {
+    "appname": "[365fun] Spinning Attack",
+    "appdev": "wind",
+    "appprice": "$0.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/HCfa6d9pqTvlil7h13y8A_OAsgLUDUq94M3OSWYCDb2Wx1PH7kWQtXsd2tEuelo8-tsCsL666up6Td9NNjBahwdCJ9aIQ1JkNBUovAW64y_AuOlA=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.spinningattack"
+  },
+  {
+    "appname": "[365fun] 3Point Shot",
+    "appdev": "wind",
+    "appprice": "$0.49",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/vEh7GBsq9MVCeiSnXAYYYK-8DzNXkjs_Fpj-s1nyxn7EJxyVrpQAuviR0E_eIZx3MO5K8CkExEHnG3shoU6dJ5WUHBj1ZOdMoLZXGVDRL8bt4uWR=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.threepointshot"
+  },
+  {
+    "appname": "[365fun] DinoRun4",
+    "appdev": "wind",
+    "appprice": "$1.10",
+    "apprating": "0.0",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/p_MKL9T4SwMGY0I3LvUdsV2C5PjbbTyn-KO7wU_Bc3okv2MFCBTcBjQ1w7UpCX4P3DvEcvEA0DatBp3l2KOJ5uqUjyep2lOen4P7kiJD6YrshNvI1Q=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.dinorun4"
+  },
+  {
+    "appname": "[365fun] Match3D",
+    "appdev": "wind",
+    "appprice": "$1.10",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/9leU7HHVFmG4RsfQrcWAuqy8oiRq_MnsRCH2FKreckBQ4h2z-NI82tR5pB1acuIndMI7IFptRL4dlQUXGxnfdfoCscKa326_JjgeXCNomMVKginD=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.match3d"
+  },
+  {
+    "appname": "Lines Square - White Icon Pack",
+    "appdev": "GomoTheGom",
+    "appprice": "$1.49",
+    "apprating": "4.5",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/X-9nVFAyBK9Hg7_7htxNapp7LCgkvwIbbw1XYA2zLIzxVwdg6Y_RExYl3PT39V2C0dOME-62n-1JDH7JlgnTUiTmKSHQJr3bFIck=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.iconpack.lines.white"
+  },
+  {
+    "appname": "Fledermaus - Square Icon Pack",
+    "appdev": "GomoTheGom",
+    "appprice": "$1.49",
+    "apprating": "4.5",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/EgIgpvsUGp5M-ZqKp_Uec1yPEjfYEU-jsC29Whcki9ec_F7KDc4PiR2-mdCjmUrdDdFSobG2En1sdQDtbe7XzRjzS-BhJ9t6Lr4=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.fledermaus"
+  },
+  {
+    "appname": "Material You Square Icon Pack",
+    "appdev": "GomoTheGom",
+    "appprice": "$1.49",
+    "apprating": "4.5",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/s14ABN-aiXjeJMoljN_0ID958te14HarRVFBeC9GsevK93RwPQxTh3VddpZKPqWdMdjXZ6TnYcxyblVz21WrKMM7RjrUz_6i1h4DMjNJjtr1GS3c=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gmg.you.r.square.icon.pack.theme"
+  },
+  {
+    "appname": "PasteLina - Icon Pack",
+    "appdev": "GomoTheGom",
+    "appprice": "$1.49",
+    "apprating": "4.8",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/uOgOqALR8QwJGxAWCiKMffTsDA3OnWt3sQcZFo_RA98PiePGIxDxn6vaKTcSfp27lpDIcYdc9IGuG_V1Lj-S2b2p3x0q5Rk0dxPuGk3OxddiKQs=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gmg.pastel.lina.iconpack"
+  },
+  {
+    "appname": "Squarecut - Icon Pack",
+    "appdev": "GomoTheGom",
+    "appprice": "$1.49",
+    "apprating": "4.2",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/ABQvsxekuuxIj6tBDa9RM17COwHq7nsJXxkOTPoRjUdwQSklsuY_8TvhzQu0zCIVoI2IaKmgTCtpnBgAvT_Wc4WqQ8hk_C0KlY9U=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.cuticons"
+  },
+  {
+    "appname": "Manager Watch Face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.49",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/8d0utVtE_61GeXvFRasUw24zehMs5Bh6kck3lhU2Csh_K7d6imXixD9kWqVhL3bLhSdAQ5mrbNTB__XtkkgOo8hpBa_4Xr0VmOZ_vAIjS4C7zvg=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.manager"
+  },
+  {
+    "appname": "Lumen OLED: Watch face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.49",
+    "apprating": "4.1",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/4wbZZUtBIrO3HH5dHi6WyXsdPpLGYGQH6ItX3z5-NCay5rHhXv8HMR-6xiGTy2T90opgZMDra6HfYgEV7MXOzRRI0LXZ69p6XWnJqVZenmwjicjM=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.pixeloled"
+  },
+  {
+    "appname": "Horizon 9: Watch face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.79",
+    "apprating": "4.2",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/Pzafs3wUQhY5DICmS5lIJ3JmmrYOj_Ek7TfzPmEweUnFdHYBDHepURcE94ph5VaSBFu8OPuZHi-QEQDqQvpZtdY_XnN4NAp1Wy5Yyq__RX6d3GSV=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.horizon9"
+  },
+  {
+    "appname": "Sci-Fi Digital Pro Watch Face",
+    "appdev": "Zaheer Udeen",
+    "appprice": "$0.49",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/yuPe4wf8VKLsthzuzHJJiWFFTJwVFOdaqrR8QDhaKV6Xrle6e8P6qtYZ_aR9y5CoGdGj_qeUBEM2_v1-reAoU2mqN96-Id6xZzfhhZYYkh0laAIb=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.zaheer.scifidigital"
+  },
+  {
     "appname": "Glare - Icon Pack",
     "appdev": "Atanu Sanyal",
     "appprice": "$0.49",
@@ -198,205 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/Pl3nd4S9DkW-9Ppd7beEfdHEFnHyp-3U4rOAprdbFOCdbCc_9xmkp06pKo0Hk6PKXSaC6eHiEH7tGv-DvZ60GXU6gTsaTugFnQA=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.ram.chocolate.otphead"
-  },
-  {
-    "appname": "Rotation Control",
-    "appdev": "Neelam Govind Bhanushali",
-    "appprice": "$0.99",
-    "apprating": "4.0",
-    "appdownloads": "50K",
-    "appurl": "https://lh3.googleusercontent.com/0NtVKfd-lD7-H5a5ziXS_w2B3EdwVYIYm2PBqYgK1hfFOmOs9Wrh5lmcIfCFyIg0x4snG47V03-bU19BDznfd4HfRwtEWd3hnEw23V2xuPQQ-w1S=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.light.rotationcontrol"
-  },
-  {
-    "appname": "BREACH – Hacking Game",
-    "appdev": "Core::24:7",
-    "appprice": "$1.09",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/JMPdXSkZZwFIXIOI5JN6ynwtcc3Z67WvozSDe6MC0s-I8p_LC0kfytafWxHWhh8ILr0oncxD7UABPw4c27_xqbZ6goazzFf9TEIXTV6uYKekrx_Gbg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.breach.terminal"
-  },
-  {
-    "appname": "Spirits Gate Ghost Box",
-    "appdev": "White Light EVP",
-    "appprice": "$1.19",
-    "apprating": "3.5",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/qqSNfKDsYyQsBvxUwC0O60SD0F4cccZZWn82gilvVaiUbjo3bTBTZbY_w-pMpNxjVThO3UxSF8hBmSKVCu_zAqUMtDcj8GNvUg5DMr-5sPbIpNGD=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=appinventor.ai_MAdelSelim.Spirits_Gate_EVPRecorder"
-  },
-  {
-    "appname": "ClipPro: Video & Photo Editor",
-    "appdev": "Dowble",
-    "appprice": "$9.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/AC5B-jCMkKdCHCTe0MxwGCf_jUcnHGzOZbcsyvsWLpOJiB_PRH88L4E-nPoaR9tU0EQdk7QEsi9Ts1HmudwitiL41O_CsInKY5v2q7cQEWplcZw=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.dowble.clippro"
-  },
-  {
-    "appname": "iSudo: Sudoko for kids",
-    "appdev": "Dowble",
-    "appprice": "$2.89",
-    "apprating": "0.0",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/H3PiaHk2Cai9oPpEl10GIumETN6JFEXeyp_bE6tUYVEnb70vjuWYnkgxiTSEJQRNjKExadnPPkvJV1_wTu-_w5Mvuq4dqJ_ZvoU=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.ram.chocolate.div"
-  },
-  {
-    "appname": "GlasX: Liquid Glass Launcher",
-    "appdev": "Dowble",
-    "appprice": "$7.99",
-    "apprating": "4.2",
-    "appdownloads": "50K",
-    "appurl": "https://lh3.googleusercontent.com/Nd-VK_VF-XygLXKhwSwwkHLv4uetPy6JawomYVCxsPv6DkLTk3A2GzSAXih3pWpBHLUPYNzPU7BEl6TdexC0OKNLaT_ltIpTnYtC=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.ram.chocolate.digits"
-  },
-  {
-    "appname": "Wise Blue For Wear OS",
-    "appdev": "ZKin",
-    "appprice": "$2.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/l4s7J26epskdBf5k03RpujmKnnwFE7SZztUuiJ2sSd5xDAlgt7gAvh7dJlQ861G0it5UQrTDwt_SMZ2ikBolx-hizQnC8cVWUVp5_GZ-d8uGuMbg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.WiseBlue"
-  },
-  {
-    "appname": "Crazy Sand - Live Wallpaper",
-    "appdev": "DotCode Apps",
-    "appprice": "$5.49",
-    "apprating": "4.7",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/6xuJMysd6kRian_7fG2BhVcFKoKUyhMAn8iS6RrPPdoUdjUEtjAF54PN2TGofFK8YUp_pE_GqH7se54IJXUeXpTpbeQ9urUL81tEYakUNsTuhcfY=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=cdev.sand"
-  },
-  {
-    "appname": "iSlip: Notes That Auto Expire",
-    "appdev": "Dowble",
-    "appprice": "$1.89",
-    "apprating": "0.0",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/hDEccE3lKjA1VRo7WaJXpwGfE9HljluE9uuZX_BMWyPQZQflVIbWbiF6v0Pm8ZBNje3RIC0wYPW8hULfuVpkF4XFbukPYb6_jgk=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.ram.chocolate.pamarthy"
-  },
-  {
-    "appname": "Cartoon Craft",
-    "appdev": "Studio NAP",
-    "appprice": "$4.59",
-    "apprating": "4.3",
-    "appdownloads": "1M",
-    "appurl": "https://lh3.googleusercontent.com/SOchygwFypesfENLYUKkAD8392y7sE8nHyd5puQuK-LuYgcrhmOnHA4XmY5Dwque_ZGUnPgFqGZg8xy3zp6tM4UDE7YpgDmRG5I=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.magmon.cartooncraft"
-  },
-  {
-    "appname": "Live or Die: Survival Pro",
-    "appdev": "Not Found Games",
-    "appprice": "$0.99",
-    "apprating": "4.3",
-    "appdownloads": "10M",
-    "appurl": "https://lh3.googleusercontent.com/n6CRx6XZjzzTBoaaO5KqR8enKz7qh_aIvVPpaMk_w40gckvljXoKUABQfcJktbL_v6oQOYlKpzOUNLNXlQpZ5MdgEv7l8gIlj60=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pgstudio.survivalpro"
-  },
-  {
-    "appname": "CoinZ: Money Games for Kids",
-    "appdev": "KidZ Zone",
-    "appprice": "$1.89",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/xWNf3Arli9RubniT1keOFrXXK1V6_fm7qge_WPWuyp34AUZFldCSeL697vTPyRP_7cp99tHKsI6KH3hk5nlbE47pn00sxm8PO165uDSDgMnuNdCk=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.kidzzone.coinz"
-  },
-  {
-    "appname": "Varwil Pink - Icon Pack",
-    "appdev": "Panoto Gomo",
-    "appprice": "$0.99",
-    "apprating": "4.5",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/h3jk9_cjchUUyDfZ8hGgz6UGw8r_Ds99GkkvpczBTmp9meRzsccZkXZYPxa0knEmUeZjZ0oPM0q-B0lSUuYbDRJhz_26yN8VY06Llf1IBUoB2xc=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.pinkblack"
-  },
-  {
-    "appname": "BlossomLine - Pink Icon Pack",
-    "appdev": "Panoto Gomo",
-    "appprice": "$0.99",
-    "apprating": "4.4",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/L_yb5PGMAEgY1WDMgVH9feqGOGfTCLlF_1OnP-dFneJ8Dp8XtBgqg96B4R19wndfDbtIsSYXx03gyzre0qdkVAMNT5gPhXqb6rf0OAMCXq3kXZf_=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.lbpink"
-  },
-  {
-    "appname": "Kamsa Squircle - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.6",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/OprZ-xmGevp4VtkyglcAtUm_M-rpSpLwMo1Bw3kBVkXRsyuEtFYLgXXXHNLR5cZmbKk088MuE62geHHXsgXYtlwwasw96sRinSQBhxKvL33u3h4=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.minkalsq"
-  },
-  {
-    "appname": "Transparent White - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.8",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/ozp2vOoVPVm8qs2jgccVzpeCtj3hQuP7hNgHkM5D5SRWXJhBsxxTrDJjMU-ALzBJ4_zoPhz47CEm5NZa8WyN_ue4YAudvQEyr5WYZvTGHrTPXYvx1Q=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.trwhite"
-  },
-  {
-    "appname": "Transparent Black - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/mghHYrXATZl8Vsd-FILSznRa6hrwoyWmK1J8eAmN9yWVaaqSfpJgB0ZRL-0GnZGfLxR373in_DRK9CpwPP5Ate8v1wUtB7MrcHMrFBr7QAx-p9xR=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.trblack"
-  },
-  {
-    "appname": "Belga Light - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.3",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/IEuJvx7AZU4KOJfAjD4daWLaZU0BhjEyrpX54yw1HCzuWi9Lj0MXjJeelf6BEBpITy24DH1g4RgmAgoQSQ1EkeniBrZTQ3fyiQ=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.minkal"
-  },
-  {
-    "appname": "Dungeon Corp. VIP (Idle RPG)",
-    "appdev": "Bigshot Games",
-    "appprice": "$0.99",
-    "apprating": "3.8",
-    "appdownloads": "1M",
-    "appurl": "https://lh3.googleusercontent.com/cNt0JG2Wjk8Ber-HlJ6LJY7NPLHnncd-LF08DsAa3xb8Kat8y-2ujSyEFaXoVm7s6rMkY7lKfu3MP3HNbhKradTrqNknIa9xZqI=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.bigshotgames.legendaryItemVip"
-  },
-  {
-    "appname": "IPTV Smart Player Pro",
-    "appdev": "Dmitri Iasibas",
-    "appprice": "$9.49",
-    "apprating": "3.9",
-    "appdownloads": "1M",
-    "appurl": "https://lh3.googleusercontent.com/iuhEeEzB93BWOYisor3dpFyrASCHAI1DhFdDdRxihSe7jddIn-Je8eeVN3AdLhbytdHEYnDHBgffYo3RP2113zG6mx88gYcpCuC_4tbEAtu7G2TD=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.iptv.smart.smarters.player.stream.tv.live.watch.streaming.chromecast"
   }
 ]
