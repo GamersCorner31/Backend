@@ -1,5 +1,75 @@
 [
   {
+    "appname": "Notch App Launcher",
+    "appdev": "Neelam Govind Bhanushali",
+    "appprice": "$0.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/y3Vbun2WaDDbjEfW3PxklAN06nuHhJXij2urdKH5KaLYY9vn7QPbIS1zDTOAQMgP6ggg_hxtMpqwPi7n9nnWRXr5PRK141lIdali9GoDQXuTf37K=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.bhanu.notchapplauncher"
+  },
+  {
+    "appname": "Velora: Music & Video Player",
+    "appdev": "Dowble",
+    "appprice": "$3.89",
+    "apprating": "4.7",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/7q_nlyIYKdSFg8qAprRIF7y-yp925rasEagVm-fLn0kBbzzrzU3emB8QBG5eQbnvaktVa_8i4zSACzGBgO3Sg2VL8fvX0S3JPj2k9AxF_zwRMr7ZWA=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.dowble.velora"
+  },
+  {
+    "appname": "Bible Master – Quiz & Trivia",
+    "appdev": "Eggies",
+    "appprice": "$2.49",
+    "apprating": "4.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/S9SXgarQcBJs_biEa66TRmLDQPpvMhvqM4imsnl6DLb1VOMsjHCWLOEFZVCokeUR_w4f4qBTqr-CMM_4JL356pjzOq9VzEKmFURxyTuDh5NSydhY=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.eggies.biblemaster"
+  },
+  {
+    "appname": "Grow Spaceship VIP",
+    "appdev": "pixelstar",
+    "appprice": "$1.99",
+    "apprating": "4.2",
+    "appdownloads": "500K",
+    "appurl": "https://lh3.googleusercontent.com/w7rn2_NoVGQ0RFQxNIOsw4ZAs7m24x01D_MG1McpPzubBeWds8LmkeWuqeSnCb9udEee_YoErV_PgsFsHGQb-bHGzpIOWQf1eG4=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pixelstar.GrowSpaceshipVIP"
+  },
+  {
+    "appname": "Slime Legends - Survivor",
+    "appdev": "Fori Studio",
+    "appprice": "$0.49",
+    "apprating": "4.4",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/ACG73vk8MxhJ6xb6RE21-4oZy6JnpLfqiT-0bZZ-5k3M3XNcorq_Xb7X8ueRZDd78nfbweCXolcBc1jiieKzmrMXiXzav-Epc-tsY3BKDeZscLQE=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.fori.slimelegends"
+  },
+  {
+    "appname": "DADAM25: Modern Watch Face",
+    "appdev": "DADAM Watch Faces",
+    "appprice": "$0.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/dhF1BCuC4Eij8eEmmot0b0LGmiueHxZL96sa0FBvMBawU9F1USX6Zlkwd7xixz5VfbxTXp79rb5jMn89HlPpY60zihfBQbGwMl7JPJwDSSonPn4=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam25"
+  },
+  {
+    "appname": "Dark Army Sapphire Icon Pack",
+    "appdev": "OSheden Design",
+    "appprice": "$0.99",
+    "apprating": "5.0",
+    "appdownloads": "100",
+    "appurl": "https://lh3.googleusercontent.com/B3QgdYUaEryuvxKYT2jLOmKp1hp_HIHuaKb_vyGw5E_GGKKUSBg9cbUyTANx-E2NRKXM5i-htQ_PamJvf7ao1podZ8LI2lLalKiFquzp6t6GZy3S=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.osheden.darkarmysapphire"
+  },
+  {
     "appname": "Quick Volume Control: Sidebar",
     "appdev": "Neelam Govind Bhanushali",
     "appprice": "$0.99",
@@ -190,16 +260,6 @@
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.horizon9"
   },
   {
-    "appname": "Sci-Fi Digital Pro Watch Face",
-    "appdev": "Zaheer Udeen",
-    "appprice": "$0.49",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/yuPe4wf8VKLsthzuzHJJiWFFTJwVFOdaqrR8QDhaKV6Xrle6e8P6qtYZ_aR9y5CoGdGj_qeUBEM2_v1-reAoU2mqN96-Id6xZzfhhZYYkh0laAIb=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.zaheer.scifidigital"
-  },
-  {
     "appname": "Glare - Icon Pack",
     "appdev": "Atanu Sanyal",
     "appprice": "$0.49",
@@ -338,65 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/xELOFUARyp48W6IEoPJ3JJgCy1MqfmS7oUzN5ziMfmnJj1OC2p-34iKffCtCBDEw0ZMeth9RNoMpgOPhzyqamIzReKKv62qRhXT__Mpv8ONsIOzeTA=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.eggies.taprush"
-  },
-  {
-    "appname": "Defense legend 4 HD: Sci-fi TD",
-    "appdev": "JoyUp",
-    "appprice": "$1.99",
-    "apprating": "4.4",
-    "appdownloads": "50K",
-    "appurl": "https://lh3.googleusercontent.com/9UNWdpSuU-gEBCrt6X3rWhtEs0zSvCCIql9CAKGpUYdHpAQ-zmen3uyTbj_MQK_s7JwnoO6kjTiXAqplN9bktUAjWUT7B9SvcKyH_B981tWJ-T7p-A=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.Gcenter.Defenselegend4.HD.TowerDefense.TD"
-  },
-  {
-    "appname": "Zombie Age 2 Premium: Shooter",
-    "appdev": "RedAntz",
-    "appprice": "$0.49",
-    "apprating": "4.3",
-    "appdownloads": "1M",
-    "appurl": "https://lh3.googleusercontent.com/K5J2bbxK0rUFrAA_xhT_Ahw5aZ1CJUT5uRwrmSwl_Bbln83yP0AFMFszxT__mKrChQYd_NQor4gGje3N4-3HsO4miwZCQ38uF4ge=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.redantz.game.za2p"
-  },
-  {
-    "appname": "Rotaeno",
-    "appdev": "X.D. Network",
-    "appprice": "$1.49",
-    "apprating": "4.3",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/aqfP7tvGkippqVs1LfdCsqR5yhevnOL0b5EGQUXbsgTfAVKaqIR0SGYHlrNvFcPul8oDzDUdvJZqnKMjAL_3cirjGsQSnATmh9-tIqVFNhC6zUcY=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.xd.rotaeno.googleplay"
-  },
-  {
-    "appname": "PicPu - Cat Picture Puzzle",
-    "appdev": "UnknownProjectX",
-    "appprice": "$8.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/6AoIGR2QOBkjvpUNFa38ffPcW9DuJmqO_V4xDAG69cpV05qjyWwkXkTNQ8Exkpua-Y1e4BRDAc66js5cCgVGFcRbR6sppHSX4lv2T_xAd1DqkU0=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.unknownprojectx.picpu.cat.r"
-  },
-  {
-    "appname": "EditX - Photo Video Editor",
-    "appdev": "PayOnce",
-    "appprice": "$9.99",
-    "apprating": "0.0",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/Dc9uVErQeZW-puU2GhCJccNIilooAA56-MmAl7yUsKG0_5CjB8gKBz0Pl_Tdlx_N0HNgeeyvGmartMquLg9hF-S5iQZhAdE7gA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=cm.pt.as"
-  },
-  {
-    "appname": "Mini Player+: Music & Radio",
-    "appdev": "PayOnce",
-    "appprice": "$4.99",
-    "apprating": "0.0",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/Pl3nd4S9DkW-9Ppd7beEfdHEFnHyp-3U4rOAprdbFOCdbCc_9xmkp06pKo0Hk6PKXSaC6eHiEH7tGv-DvZ60GXU6gTsaTugFnQA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.ram.chocolate.otphead"
   }
 ]
