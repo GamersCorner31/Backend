@@ -1,5 +1,35 @@
 [
   {
+    "appname": "Radio Navigation Aids Trainer",
+    "appdev": "Mario Sabogal",
+    "appprice": "$6.49",
+    "apprating": "4.4",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/quKSqL77V_LvuhLqyMB3eSLIBHMtbbnd2L4A1P6hILbzQ5Iq-qfpLG6WTzacfeLenRLg2CBp_ntsycIJsXW5su9yrHAj_-q5kwM=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.PilotEffect.NavAidPro"
+  },
+  {
+    "appname": "Tech Quiz Master - Quiz Games",
+    "appdev": "Eggies",
+    "appprice": "$2.49",
+    "apprating": "3.8",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/858JKSEnUm71o_8GCRJY6NPwfAgakKkkUnZuxKZ1jJ0bZDJRHacxs19jOL0VEuzjwki3zz8B5bYvpSLWW7bsHI7EjdMLNcpHDMbBm5y3c115zQQ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.eggies.techquizmaster"
+  },
+  {
+    "appname": "Neon Crush",
+    "appdev": "Crown Games Entertainment",
+    "appprice": "$0.05",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/xzbbvhMITAYG2kXQdI-09p7uxlz9q_UrWGBGR5Ry9EON4VdpKkt0VWQLdB6Gp41l1W2u9l6_xV7ZBgufq_Ahtb4oxqlhii4SYO1dJe1MOeZ0V8oGIRbYBdtPLy4F=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.crowngames.neoncrush"
+  },
+  {
     "appname": "Halloween  - Icon Pack",
     "appdev": "Panoto Gomo",
     "appprice": "$0.99",
@@ -368,35 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/8d0utVtE_61GeXvFRasUw24zehMs5Bh6kck3lhU2Csh_K7d6imXixD9kWqVhL3bLhSdAQ5mrbNTB__XtkkgOo8hpBa_4Xr0VmOZ_vAIjS4C7zvg=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.manager"
-  },
-  {
-    "appname": "Lumen OLED: Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.49",
-    "apprating": "4.1",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/4wbZZUtBIrO3HH5dHi6WyXsdPpLGYGQH6ItX3z5-NCay5rHhXv8HMR-6xiGTy2T90opgZMDra6HfYgEV7MXOzRRI0LXZ69p6XWnJqVZenmwjicjM=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.pixeloled"
-  },
-  {
-    "appname": "Horizon 9: Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.79",
-    "apprating": "4.2",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/Pzafs3wUQhY5DICmS5lIJ3JmmrYOj_Ek7TfzPmEweUnFdHYBDHepURcE94ph5VaSBFu8OPuZHi-QEQDqQvpZtdY_XnN4NAp1Wy5Yyq__RX6d3GSV=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.horizon9"
-  },
-  {
-    "appname": "Glare - Icon Pack",
-    "appdev": "Atanu Sanyal",
-    "appprice": "$0.49",
-    "apprating": "4.8",
-    "appdownloads": "500",
-    "appurl": "https://lh3.googleusercontent.com/vXlelcFIWEiJU6K0AIy426Z3Z6oJ25bSzhrL5qLxHnGWUtAdiaCI6subaGzQlvljdI_CCgJuCzCzCUdXpNMbosxt_WYuwV1Eit0gvsJzeLO7ihCn=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.atanusanyal.glare"
   }
 ]
