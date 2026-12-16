@@ -1,5 +1,15 @@
 [
   {
+    "appname": "Words Search - Premium",
+    "appdev": "A.V.A - Smart Games",
+    "appprice": "$1.99",
+    "apprating": "4.1",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/bVnfSVdorufCA3RAidY9SE2c7s5bK8gmyuvF9JJ_tHQ8Y0b31tOjGC4dKijVdOfLaP_aVDAn9_hY9Gijow6YAFWVcpZQH23rqxbI9wsiTXkKbdQd=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.ANOOGAMES.WordsSearchPremium"
+  },
+  {
     "appname": "Image Resizer",
     "appdev": "SwiperyLab",
     "appprice": "$2.99",
@@ -388,15 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/HCfa6d9pqTvlil7h13y8A_OAsgLUDUq94M3OSWYCDb2Wx1PH7kWQtXsd2tEuelo8-tsCsL666up6Td9NNjBahwdCJ9aIQ1JkNBUovAW64y_AuOlA=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.spinningattack"
-  },
-  {
-    "appname": "[365fun] 3Point Shot",
-    "appdev": "wind",
-    "appprice": "$0.49",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/vEh7GBsq9MVCeiSnXAYYYK-8DzNXkjs_Fpj-s1nyxn7EJxyVrpQAuviR0E_eIZx3MO5K8CkExEHnG3shoU6dJ5WUHBj1ZOdMoLZXGVDRL8bt4uWR=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.threepointshot"
   }
 ]
