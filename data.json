@@ -1,5 +1,15 @@
 [
   {
+    "appname": "Calendar Pro for Wear OS",
+    "appdev": "Thomas Otero",
+    "appprice": "$2.99",
+    "apprating": "4.4",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/tKa98feO8PGxdy277BAqlTVN6ybgB8H6FMDeODHexPEMxOaTCB6PeR4voY9L6ADJ4O0TF-GnorvAJacPkgY7wa7Wzn_i3KZoZFYob29G-EiV8UI=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.h3r3t1c.prowearcalendar"
+  },
+  {
     "appname": "Words Everywhere PRO",
     "appdev": "LittleBigPlay",
     "appprice": "$0.49",
@@ -388,15 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/MwQkzmDriOlrkqxU8E6cAxByKS-PAsuF5nOP3KdngxfPpKYSa2z6C29_3pDdMUfx5d_uJxVIPMT_tcTLZEe0P9J3No9r-myfxzU=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.fansipan.stickman.shadow.knights.fightinggames"
-  },
-  {
-    "appname": "Jewels Match 3 Puzzle: Offline",
-    "appdev": "PlayTake Studios",
-    "appprice": "$3.99",
-    "apprating": "4.5",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/NIkMXcjXB4dM4VlisgSTFmIAdHMxyrVg5JN9rpGkBQk-E0S6ekSSxxPimzMjy19kHexMr0eDx-lF5tTeGeOW8LW2wDLWvUw-25eKjmsT2y_O4Qg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.playtake.puzzle.match3"
   }
 ]
