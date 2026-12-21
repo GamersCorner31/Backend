@@ -1,5 +1,15 @@
 [
   {
+    "appname": "Mono Classic Watch Face",
+    "appdev": "Smilie Ideas",
+    "appprice": "$0.49",
+    "apprating": "4.6",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/mAP3ZUGhFpC06rEjAoDexmWPcR7GygkduGZZgvDs6MD2_De1MSVAbGJdLg-2fZWSXbDwZxi2KjkVKZGRrQ3HsVvMCL6Vk_17uMfOhKqCVORI3HEM=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.smilieideas.classicdigital"
+  },
+  {
     "appname": "Cube cube",
     "appdev": "Manja Studio",
     "appprice": "$0.49",
@@ -388,15 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/8rVfDXAW07zGjTMWQpoXJ4MSqHBrAstSk1LkXeE8nytwXD6fGcoa-cvwrty4JrkWUzcvAgt2FxgdpsjSiUN5GvNWVVoIHMwH5b4OznKA60X5BH7meg=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.analogm4"
-  },
-  {
-    "appname": "Gradient Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.49",
-    "apprating": "4.2",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/a65SSDP0bX6Z9h-Pls8cajfZkBr3wyPDo5NmcfzajFGNjNk178hNst2Du3v2t9RFYQCeq6dXugY_G2wTN2N_XDSjG_c-crNR0umjqOIk0EjuEAiS=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.gradient"
   }
 ]
