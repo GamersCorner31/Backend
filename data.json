@@ -1,5 +1,25 @@
 [
   {
+    "appname": "Fruit Connect Puzzle",
+    "appdev": "ExoPlay Interactive",
+    "appprice": "$0.49",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/Zj9NB1SC6ITRGBfGlQIa4uhqedfhHR4ucDSTiM7mF518RhBLcZwI47n31_1iAed7WrBJBy0uLdbBOFSZjUnHX9Iy_yxWtyvvO0n-xXg-LPMEZqnuWQ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.exoplayinteractive.FruitConnectPuzzle"
+  },
+  {
+    "appname": "Spelling Challenge PRO",
+    "appdev": "LittleBigPlay",
+    "appprice": "$0.49",
+    "apprating": "4.5",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/SPO46l8Shb3BdkKVHgoE1vSz-O7L0yp_sTM2pZtPLb0HAVHmJGnr0UJEfAdi1hGyU4D1kCymLzyY4zp2z-rGfjduEfNDjVGl1yo=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.premium.spellingchallenge"
+  },
+  {
     "appname": "Foldline: Traffic Racer",
     "appdev": "Eggies",
     "appprice": "$4.29",
@@ -378,25 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/6pDLO2afuRRGdVp3SkyuOW9bCpiIKJt6Ctt6G-a9py2dTyU0YDb5Khg3dxT2oJwASliz3oPCX46k74WpuKMyxvzKHiHQMjTAw9Yt4Os1hThtY2vwfA=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.bhanu.darkscreenfilterpro"
-  },
-  {
-    "appname": "1Widget: Home Screen Controls",
-    "appdev": "PayOnce",
-    "appprice": "$2.89",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/BXAZEHECL4mvy7JR8RL8rLMSc5pOOaE3CD67rneRQATPECfvrT9gZO0EUXapOm3Kj2b5xUyrRpIpJ4qBxk4DkF4Vtf9xG_382mfq=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=san.si"
-  },
-  {
-    "appname": "Arcs N6 Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.79",
-    "apprating": "4.6",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/9VXo3bWGU6FIkkuN0IqzJjRv8TXbqgPtmRl_jHgQUEn4B6s_U8b95lnv8pyum49W4hQG5pR27Z-c4J52fLBSlCmYL9BKPTgAS41uqnhaDTQV1iQ=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.arcsn6"
   }
 ]
