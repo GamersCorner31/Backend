@@ -1,13 +1,63 @@
 [
   {
-    "appname": "Mono Classic Watch Face",
-    "appdev": "Smilie Ideas",
-    "appprice": "$0.49",
-    "apprating": "4.6",
+    "appname": "Foldline: Traffic Racer",
+    "appdev": "Eggies",
+    "appprice": "$4.29",
+    "apprating": "0.0",
     "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/mAP3ZUGhFpC06rEjAoDexmWPcR7GygkduGZZgvDs6MD2_De1MSVAbGJdLg-2fZWSXbDwZxi2KjkVKZGRrQ3HsVvMCL6Vk_17uMfOhKqCVORI3HEM=s200-rp-e7",
+    "appurl": "https://lh3.googleusercontent.com/nEJoLcw5fbiBo71VKFYOa1WktQBPvphVFKoQSi_mVHnvYKKdSpcdk68AFdb1dXzbPraCrJUmN_1mXjjoJFNVO0cYa7XdaXjPcy8Xkj37M4tYwoOw=s200-rp-e7",
     "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.smilieideas.classicdigital"
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.eggies.foldline"
+  },
+  {
+    "appname": "Quick Age Calculator",
+    "appdev": "Neelam Govind Bhanushali",
+    "appprice": "$0.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/HZ-3nudjz_HvaALroDlsI773U8pPiwKKjQQe7onI0crZH1y3Ke8X3xggLB_5gNnS66sEOdxs_7yKqvNsBXBQjvjjdFG-WVciI4IWYz-K9DEz15EJ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.greatapps.agecalculator"
+  },
+  {
+    "appname": "[VIP] Black Shadow : Idle RPG",
+    "appdev": "SUPERCLAY Inc",
+    "appprice": "$9.99",
+    "apprating": "4.1",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/ztnmeVtAt5pf6sOsc1TS7XD18DHhZqXdVYY2_QKsWGxmF2-r3xUomEljI2u8r96BGAQ4e4BQuZkBys5kupOciR9MuT_YVQV1uqI-w1JlycHorI4=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.superclay.superknightvip"
+  },
+  {
+    "appname": "Dot - Aline Same Color Dots",
+    "appdev": "UnknownProjectX",
+    "appprice": "$1.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/iivLDIXH5osc78IgQgLiDwRHFB_mhg8CTv5mWwKlT7thk89eVLhbfwEawuP972yXWu2zBZG14Wm0R78R5KnLB-PCHFopJAkoeV9Z8HVGWV8mCZfm=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.unknownprojectx.dot.r"
+  },
+  {
+    "appname": "Video Speed Editor",
+    "appdev": "SwiperyLab",
+    "appprice": "$4.99",
+    "apprating": "4.7",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/ha_EH114MpXKrYsxzZk7e-ycq7IdydX0cIMccgciNUjuuKEI7ufijUKrrPPw0d4VG8UeQlc3adBTO7bjcs3USXppYBkm4_DaD2q-hHQbImJaMBr6=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.swiperylab.speedupvideo"
+  },
+  {
+    "appname": "Neo Monsters",
+    "appdev": "ZigZaGame Inc.",
+    "appprice": "$0.99",
+    "apprating": "4.6",
+    "appdownloads": "5M",
+    "appurl": "https://lh3.googleusercontent.com/luUzs_cE0y2Wpj8Xk3RAy1PGmykg2hL5BCLB3CaJ6ftTezZmEk1FIYpxJb9OGYRiKy-MfyKy0U8KOMI-QXtKk8jikj8oGXns3A=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pockettrend.neomonsters"
   },
   {
     "appname": "Cube cube",
@@ -88,16 +138,6 @@
     "appurl": "https://lh3.googleusercontent.com/ctzWlnI870ci6v4NQsnVW5M-hKCXdglUt4dwmS7Duhf2K0a10YoU5ozkzb1qM2Xynhkw5HqYh1NvugMESLdQFL_JJTzMjjhptD-CNX20oA-Twklj=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.bluetr"
-  },
-  {
-    "appname": "Smart Dashboard Watch Face",
-    "appdev": "Zaheer Udeen",
-    "appprice": "$0.49",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/qWf4INrpMYr1V3vDcvCNDpjgTZiqXoyPoCVBbH2EoeDZjP7l7Xejz9Ka-SY2J06LUNcIF-JRoazAGkAs2gf07XPY23exqldAF4Z8iEjGRYZjlEc=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.zaheer.smartdashboardwatchface"
   },
   {
     "appname": "Mikan Orange - Icon Pack",
@@ -320,16 +360,6 @@
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.h3r3t1c.prowearcalendar"
   },
   {
-    "appname": "Words Everywhere PRO",
-    "appdev": "LittleBigPlay",
-    "appprice": "$0.49",
-    "apprating": "3.8",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/_ONUK7q27HQjdEyLduic3k6cv4hqMbg4fUYaHmR99js47MPEbfYpY3Krh-GoQKfzJDVeGIE3HvdYN3kmbWkQ-rNvnvzPJZkV2Q=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.premium.wordseverywhere"
-  },
-  {
     "appname": "Long Jelly-Chain",
     "appdev": "UnknownProjectX",
     "appprice": "$5.99",
@@ -360,16 +390,6 @@
     "appredirecturl": "https://play.google.com/store/apps/details?id=san.si"
   },
   {
-    "appname": "Sound Meter & Noise Detector",
-    "appdev": "Tools Dev",
-    "appprice": "$2.99",
-    "apprating": "4.6",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/QwJtplBYQ13mxB5hBEcyoHYeoEV7X-sWhb5li-qzfqthNVe0NavRdLWQgt13-nVdyjlup8VjPLvx8Od289VcY0Uz1kNM9E0nenuVDaNcLjjCueM=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=coocent.app.tools.soundmeter.noisedetector.pro"
-  },
-  {
     "appname": "Arcs N6 Watch Face",
     "appdev": "amoledwatchfaces™",
     "appprice": "$1.79",
@@ -378,25 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/9VXo3bWGU6FIkkuN0IqzJjRv8TXbqgPtmRl_jHgQUEn4B6s_U8b95lnv8pyum49W4hQG5pR27Z-c4J52fLBSlCmYL9BKPTgAS41uqnhaDTQV1iQ=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.arcsn6"
-  },
-  {
-    "appname": "HYB: Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.49",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/rB9BLfjtxZP50DT-h8F4RdweavxM6zNp14m45ms1Q7HQTTcPKwFcDvt73bt20IX-nFC3S3Bv4thnZAj0wgbvbNWzOV_Iu849EDxaEj9tCYv5DuybaA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.hyb"
-  },
-  {
-    "appname": "Analog M4 Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.49",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/8rVfDXAW07zGjTMWQpoXJ4MSqHBrAstSk1LkXeE8nytwXD6fGcoa-cvwrty4JrkWUzcvAgt2FxgdpsjSiUN5GvNWVVoIHMwH5b4OznKA60X5BH7meg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.analogm4"
   }
 ]
