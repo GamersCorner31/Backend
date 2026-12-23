@@ -1,5 +1,35 @@
 [
   {
+    "appname": "Brain teaser puzzles",
+    "appdev": "ExoPlay Interactive",
+    "appprice": "$1.09",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/0gotxod71MmQ-zYgb23Eh2VZXlYZiL-1TvBDwYOuwNk6Y4-BAjz7uHPWosyID5quV98EuyXo124OhCeEGAwzy_t77bRAuB0dKejOuOBRoaQ3bHby=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.GameZilla.brainteaserpuzzles"
+  },
+  {
+    "appname": "Traffic Jam Cars Puzzle Legend",
+    "appdev": "MobGame Pte. Ltd.",
+    "appprice": "$4.99",
+    "apprating": "4.1",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/ibvBzt1eOrnZhxYc8gNA7QLeQLSGpAjENq6UB8w4E_p-Mm-YGPwPYCOaK87jxmnxqSCsYzsqYK6aoW7gzER8dhp8F9gLkz6ITJBUIPUyOT-5dL4=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gtm.trafficpuzzlepremium"
+  },
+  {
+    "appname": "Bright LED Flashlight Pro",
+    "appdev": "Tools Dev",
+    "appprice": "$2.99",
+    "apprating": "4.4",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/OJPLMHn77goC7l1UBi-Bhj9N1sJxAh8RtQlNULSNPM7UiRaOWgSuRK_wCZptaHv4fnYi37bOhoHJDplol2ZmtJzPsx9jKGM9apSsrMBF8KIAxQ6Z=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=coocent.app.tools.light.flashlight.pro"
+  },
+  {
     "appname": "[VIP] Mr. Balcan Idle",
     "appdev": "SUPERCLAY Inc",
     "appprice": "$9.99",
@@ -368,35 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/tod_7p3w4Raf0kKhaRqYZ9Dc42RrNK2I2Mltw0FSampTryWOlj-xRW6XAAqrPVmdw53HP3mchbl7VgujjEOWVSI3t6QEonFtiA=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.TheSiliconValleyOneManArmy.VRAPP15"
-  },
-  {
-    "appname": "Push Up Counter",
-    "appdev": "SwiperyLab",
-    "appprice": "$2.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/D4_U9IjwtNSEYjJyWVhz7xNPxzxho6U_M7g7KvQvEUY4p3hUkHnOtwjbuyuujIH8wbYAzIMpahEuPRpQMq17TAQ-NRPMSHkhooE8jdw6yoKWi8jL=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.swiperylab.pushupcounter"
-  },
-  {
-    "appname": "EXD045: Material Analog Face",
-    "appdev": "Executive Design Watch Face",
-    "appprice": "$0.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/YRqZcPvouGMV4ycCYs2_WkyZX4fNyCy9htmMkzDDxerwVCr8PZCgSG6L-vNS6HyjqykZLHd788jr-b22BXoe5Txxyeqb8jxpKrYX0oSW5sfhB2AXkg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.exdwatchface.exd045_nothing_pixel"
-  },
-  {
-    "appname": "Calendar Pro for Wear OS",
-    "appdev": "Thomas Otero",
-    "appprice": "$2.99",
-    "apprating": "4.4",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/tKa98feO8PGxdy277BAqlTVN6ybgB8H6FMDeODHexPEMxOaTCB6PeR4voY9L6ADJ4O0TF-GnorvAJacPkgY7wa7Wzn_i3KZoZFYob29G-EiV8UI=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.h3r3t1c.prowearcalendar"
   }
 ]
