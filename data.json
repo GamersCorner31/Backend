@@ -1,5 +1,45 @@
 [
   {
+    "appname": "Truth Or Dare Pro",
+    "appdev": "TRYONI ARTS",
+    "appprice": "$0.99",
+    "apprating": "4.3",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/DEgpu4Bm-WJ2j6qVFE9BGD4FxL3W5rvoYXzm118-QLu1HJE24cuiYm7T8O2zyODybGxHm7QfB_D7KZjf3BzXtEFI1WvYiFtniYtPb-N6JvbioCn_=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.tryoniarts.truthordare.noads"
+  },
+  {
+    "appname": "Bricks Breaker Pro",
+    "appdev": "TRYONI ARTS",
+    "appprice": "$3.99",
+    "apprating": "4.3",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/fx3kDNyIT8VcZThOunEhJkWP-Fi-UTQigtAsXv1fQXwPxu1Qg42EEGrlUtlEWsUW8Vkhl0P99gbZqHiy5EBUB2XNgg-r9g3OSPY=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.tryoniarts.brickbreakerplus.noads"
+  },
+  {
+    "appname": "Fractal Space HD",
+    "appdev": "Haze Games",
+    "appprice": "$1.99",
+    "apprating": "4.6",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/aQxlixjo1PpS2CK77cdCLu7aC_m4GAMAlpvOqd3mPSPOyu6-JViH9ojxNr71j2UZkn8-rPmmCWkRT7b_oujZJCvxxJ6hmgf2jQ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.hazegames.fractalspacetv"
+  },
+  {
+    "appname": "Digital Watch Face MB400",
+    "appdev": "MikichBlaz",
+    "appprice": "$1.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/m8HtNz8vkjUVaqaUZiqDdGgGXA3JpJO2kE6uq6R2xh_uMoRuRNx8Ga5DPP-AH8eUoF7nn-IdgfDshyUOWfUstbLQQVsXkj0DTAk3tAndNdfFDA8=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.mikichblaz.digitalwatchfacemb400"
+  },
+  {
     "appname": "Brain teaser puzzles",
     "appdev": "ExoPlay Interactive",
     "appprice": "$1.09",
@@ -210,16 +250,6 @@
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.octagon"
   },
   {
-    "appname": "Sound Meter - Decibel Meter",
-    "appdev": "Tools Dev",
-    "appprice": "$2.99",
-    "apprating": "4.7",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/p0sDMYtxHEKvoG-W1ormN2K680ptFj_SQuGq8XmMLSef6ealdln1k2lOqWllKL7LdxDtrUWXeH6uGee9ITJbxtn1gocDnY0gjC_HswFOIICC18I=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=app.tools.soundmeter.decibel.noisedetector.pro"
-  },
-  {
     "appname": "Sora Blue - Icon Pack",
     "appdev": "Panoto Gomo",
     "appprice": "$0.99",
@@ -368,35 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/apMzoevg7SZ2_XEjxyda-MuuvpNRg6hUpwc1STsk6u4rq2NjW2taWjxvbeyqXNfAaSCm4ZuJPb4gjtAWwlFf9i7CYOaKrpFIJ80=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.HolyCow.MysticPillars"
-  },
-  {
-    "appname": "Space Shooter: Galaxy Attack",
-    "appdev": "Unicorn Studio Official",
-    "appprice": "$0.99",
-    "apprating": "4.3",
-    "appdownloads": "5M",
-    "appurl": "https://lh3.googleusercontent.com/iKSdczeRNAGkzpJmqP3GOxs_xfhBofVUPijIfKLB5HVzGEt0FCLal0i3-cym_HuAH9csu7Iqz-FQtmEW9Zb3uGHXC-aGxvaKPnKZ=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.space.shooter.alien.galaxyattack"
-  },
-  {
-    "appname": "VR Sport Tuning Cars Show",
-    "appdev": "Studio 87 International",
-    "appprice": "$0.99",
-    "apprating": "0.0",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/qqG4GATCXOG6TAIcunrzds8zDz-DYFqpIx6nAv6eDdZjp-hS2Hds9eHREIzbGT2bVu0iSD2FTHoAUAsNk5LiZIuG1DAPM0Mn3cZQ=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.TheSiliconValleyOneManArmy.VRAPP16"
-  },
-  {
-    "appname": "VR Classic Cars Show",
-    "appdev": "Studio 87 International",
-    "appprice": "$1.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/tod_7p3w4Raf0kKhaRqYZ9Dc42RrNK2I2Mltw0FSampTryWOlj-xRW6XAAqrPVmdw53HP3mchbl7VgujjEOWVSI3t6QEonFtiA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.TheSiliconValleyOneManArmy.VRAPP15"
   }
 ]
