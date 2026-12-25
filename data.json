@@ -1,13 +1,153 @@
 [
   {
-    "appname": "SamWatch Christmas D 2025",
-    "appdev": "Samtree",
+    "appname": "[365fun] Matching Game2",
+    "appdev": "wind",
+    "appprice": "$1.10",
+    "apprating": "0.0",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/4CZretwuBr-V4EzCzivuqjJestH91vTA1ZRDb8M2GQg10QR8vadLPkgh0PnAaCVrxawX6wvG5NkcHkTnUrYYOwjvxyc_mwCSjGVXchU6irmYJnqTNQ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.whitewind.matchinggame2"
+  },
+  {
+    "appname": "CherryLine - Red Icon Pack",
+    "appdev": "Panoto Gomo",
+    "appprice": "$0.99",
+    "apprating": "4.9",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/vKjPL79H6wf0NbntwE7ZhZM433XquTOp2q0vhsprf-RDIuwtVwbsh9lWfbWgSPtv9qCbKIUaGTg2TEjQNKpa1RdF7ItR9MK-KcJIYVNOngsiOs3C5g=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.lbred"
+  },
+  {
+    "appname": "Privacy Browser",
+    "appdev": "Stoutner",
+    "appprice": "$4.99",
+    "apprating": "4.2",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/MovSlqkIcldtfnyRaAejOa6nW4MwOoaRU9xLAfnX88Ry-56EYVwOlaXiuLyWjKUxoAVLDH26WhmpVnmaqlhmGjVy2lLCguqdwlQ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.stoutner.privacybrowser.standard"
+  },
+  {
+    "appname": "Railways - Train Simulator",
+    "appdev": "Infinity Games, Lda",
+    "appprice": "$2.19",
+    "apprating": "3.7",
+    "appdownloads": "500K",
+    "appurl": "https://lh3.googleusercontent.com/_pLhVCcde-J-gsPmo2UxlnwoKlFkPLr6pIiHj_-wyoYaDtuowCRUmnCQz4QO413x4gmXPhM2eWRWdct93nCcvcLbPFWZ5EpSOFY8=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.infinity.railways"
+  },
+  {
+    "appname": "Analog Basic 25 Wear OS 5+",
+    "appdev": "OQ Watchfaces",
     "appprice": "$1.49",
     "apprating": "0.0",
     "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/dHTs-QlZKGs0__6CmXWRycbbxYaNSx3hUp2qr6mFh-I7Mrn3y2vYeFc7tXd-vFo8NMQz2Uq8CPEIEwode1xoEUG2NUhuyKwmZJgOg7yXTwUpxN24=s200-rp-e7",
+    "appurl": "https://lh3.googleusercontent.com/eyM0IvAEzU_VOThnQLwOClsDxS_tqRf1OiH4y2TwZucGys8nxS-cPzhQXTUfcua3I0CkPTjpir3YH6Z--amArgNEuueTkDFxJBOICwvnLZv8EZRW=s200-rp-e7",
     "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_christmas_digital_2025"
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ab25"
+  },
+  {
+    "appname": "Ai Game Maker: Create Games",
+    "appdev": "Ekaterina Liangasova",
+    "appprice": "$19.99",
+    "apprating": "4.2",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/2_PD1kKe12kI5OGiNkFOMWsfIZV4qpuyRfD5NNIYM9kWvhyZGUR8PhfqSpWPQZZS3qkyQnlA6YD9Bpz214BRyifkrurIuATjU-f65AqvacVUuJQ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=ai.game.maker"
+  },
+  {
+    "appname": "Traffix: Traffic Simulator",
+    "appdev": "Infinity Games, Lda",
+    "appprice": "$2.19",
+    "apprating": "4.7",
+    "appdownloads": "1M",
+    "appurl": "https://lh3.googleusercontent.com/B4gYqx3m3nwCPAWbPjhnTIRqzC1BAekKM6JBaL2YlDf0wb58mvkJiYWb6SWN58lrBkAVrKPmc4Oiee4DYYsQ6IkqRRlAeyDcFoGM=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.infinity.traffix"
+  },
+  {
+    "appname": "Winter Animated Watch Face",
+    "appdev": "Galaxy Design Studio",
+    "appprice": "$1.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/PV3YvTi70AgmJK3P-deQAC9fUAopThL0zaNgXvPbryejUAK5R70gvhJbxo6gzdcN8BCJ57WUdQ0O8zs6Zuoj7Fk1SDRwpttSGQqlUs8PFYODo0j0Pw=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.winter.galaxydesign"
+  },
+  {
+    "appname": "Defense Zone 3 Ultra HD",
+    "appdev": "HC GLOBAL DISTRIBUTION LIMITED",
+    "appprice": "$2.99",
+    "apprating": "4.5",
+    "appdownloads": "1M",
+    "appurl": "https://lh3.googleusercontent.com/TObPTj3cx78x5mBbTDJl6DUT1K7xlJuiCgSO3LIa7RSzNEQ8kqE2xAn3Ws_bcu9qTjHClSlyhH2R849F8IcYYVKkXiICq9pjrsZv=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=net.defensezone3.ultra"
+  },
+  {
+    "appname": "Defense Zone HD",
+    "appdev": "HC GLOBAL DISTRIBUTION LIMITED",
+    "appprice": "$2.99",
+    "apprating": "3.6",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/ucUAjGDo1Hur8IbRpWcjUAbB2quexCcaK_mxMox5zKx-C57jjE5ZQ31YCDBuXfvxrT_CmxJ-EyanF3bA1HqNwL_nIZw43aeSQDg=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=net.defensezone"
+  },
+  {
+    "appname": "Cricket Cards -Tiles Sort",
+    "appdev": "Gamezilla",
+    "appprice": "$0.49",
+    "apprating": "0.0",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/Q6ogOpYA-KnUtxKL97hxM-QnG0jxkytN5tJXN1LixqLBcnQfgnn685EFhoatpnSwAxart9RS80HXIexY_MK8jc_NqOeDwUgdxHR2ECaNl5d1l8PJLw=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gamezilla.cricketcards.tilesmania"
+  },
+  {
+    "appname": "Color Block Sort",
+    "appdev": "Gamezilla",
+    "appprice": "$0.79",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/Zx9_RY02HqCl_fmSQumcSWEZ89TJognuxY7veVCehZBmGVviWb-lMmVpuwwpm0PdxKtGRRp2FE9fbz7FhIYB_qIa9XQWL28dtmk0Tbfl5qtnHw9d=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gamezilla.colorblocks.sortmatch"
+  },
+  {
+    "appname": "Meteoroid - Icon Pack",
+    "appdev": "GomoTheGom",
+    "appprice": "$1.49",
+    "apprating": "4.2",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/Hn9CGR_we_CJ1a5Jqylmdjk2h-rAwb8tk4bbmS5Lgtad6ubMryo2mF2_AbmEtOuf6VxWmKip_QIfeCSNTcPv_pXBCH9jVgyTirJ0FqZzTx9kWViZ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gmg.icon.pack.meteoroid.theme"
+  },
+  {
+    "appname": "Squid - Icon Pack",
+    "appdev": "GomoTheGom",
+    "appprice": "$1.49",
+    "apprating": "3.9",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/Spz3Vam1WAqbQOpz76f3LJuhjeqg7jQ8FV5aFSTUDOn1J0leYuE1onIwULytJhaeH82Ey9szoUazhiYv1P9sp_c2NrU9sTd4MhwzrqloWfFuzn6dsA=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gmg.icon.pack.squid.theme"
+  },
+  {
+    "appname": "You-R Circle Icon Pack",
+    "appdev": "GomoTheGom",
+    "appprice": "$1.49",
+    "apprating": "4.9",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/LzhUtMyIR1COOvnoOEW834Jhk2C72ctSwkogG4pFx-2Q1Aeoq_NrDveW_zFYyJYUQCDHyM_hdo1IE7WsUGwTPFox8-bU1t0tvo26x-yu2cbTaEmu0Q=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gmg.you.r.circle.icon.pack.theme"
   },
   {
     "appname": "Deals Tracker PRO: eBay Alerts",
@@ -90,16 +230,6 @@
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.yuandroid.Battery.Widget"
   },
   {
-    "appname": "Digital Board Watch Face",
-    "appdev": "Smilie Ideas",
-    "appprice": "$0.49",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/SM6jplg2ZLOn1hUU89scXOBfwT0aDoqct47QEhr7eNG5632Mr2SMN5eAPU9lirLt61mxG6sSJNwfeH3i1wJzFEM9ECEdjMub1uGTFDLpuGqEQKri-w=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.smillieideas.digitalboard"
-  },
-  {
     "appname": "Truth Or Dare Pro",
     "appdev": "TRYONI ARTS",
     "appprice": "$0.99",
@@ -128,16 +258,6 @@
     "appurl": "https://lh3.googleusercontent.com/aQxlixjo1PpS2CK77cdCLu7aC_m4GAMAlpvOqd3mPSPOyu6-JViH9ojxNr71j2UZkn8-rPmmCWkRT7b_oujZJCvxxJ6hmgf2jQ=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.hazegames.fractalspacetv"
-  },
-  {
-    "appname": "Digital Watch Face MB400",
-    "appdev": "MikichBlaz",
-    "appprice": "$1.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/m8HtNz8vkjUVaqaUZiqDdGgGXA3JpJO2kE6uq6R2xh_uMoRuRNx8Ga5DPP-AH8eUoF7nn-IdgfDshyUOWfUstbLQQVsXkj0DTAk3tAndNdfFDA8=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.mikichblaz.digitalwatchfacemb400"
   },
   {
     "appname": "Brain teaser puzzles",
@@ -220,16 +340,6 @@
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.exoplayinteractive.FruitConnectPuzzle"
   },
   {
-    "appname": "Spelling Challenge PRO",
-    "appdev": "LittleBigPlay",
-    "appprice": "$0.49",
-    "apprating": "4.5",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/SPO46l8Shb3BdkKVHgoE1vSz-O7L0yp_sTM2pZtPLb0HAVHmJGnr0UJEfAdi1hGyU4D1kCymLzyY4zp2z-rGfjduEfNDjVGl1yo=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.premium.spellingchallenge"
-  },
-  {
     "appname": "Foldline: Traffic Racer",
     "appdev": "Eggies",
     "appprice": "$4.29",
@@ -288,115 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/luUzs_cE0y2Wpj8Xk3RAy1PGmykg2hL5BCLB3CaJ6ftTezZmEk1FIYpxJb9OGYRiKy-MfyKy0U8KOMI-QXtKk8jikj8oGXns3A=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.pockettrend.neomonsters"
-  },
-  {
-    "appname": "Cube cube",
-    "appdev": "Manja Studio",
-    "appprice": "$0.49",
-    "apprating": "3.5",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/VmrRi9v21BNiZEj0B6BE4P0vemIoz1Dck3Xilx3GaEzCSZeMyVUI1WCD3MahASkOhNTAl8Ila9lJd6zPaIuE2GiAPE7jUjfm98H8sigzF0-71__P=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=studio.manja.cubecube"
-  },
-  {
-    "appname": "Gem Shoot",
-    "appdev": "UnknownProjectX",
-    "appprice": "$4.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/rf5bwtyPMmvN6L4HnIc6RZoAF2w6RrHZwDhj8LmWclYKQ6PCxjQqHchsYN9NW5l5jPPknNouTqei2pkv91bCpC0a6PDdizUU73VmxP6zybaTO4o9=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.unknownprojectx.gemshoot.r"
-  },
-  {
-    "appname": "Octacrop - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.5",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/fdsNxPD5IMSRdM7AVX-gib75Kw32VEyA6w4YHQjdNCgGgVFPeD13MFIu1xUjx7t9yeRwk5OuQAJwWyqojuYMCZhOzBe9RHbwdvPgMeEkSaIy_fcqZw=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.cuticono"
-  },
-  {
-    "appname": "Ocean - Blue Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.6",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/fAxEwJ5zma1mdjM65nx6yLPs1VZbtv7FCj1He13is060w8Q9MLEiUo7aJ37s_xXfKOv2CmYu_tG_-4dv0VoywWNB3bBCuQ2BKCKXXrXzqkSVKnIm=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.darkblue"
-  },
-  {
-    "appname": "OctaRing - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.5",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/3Fdl3CaBRkyqO_cp4UTVxnr6epuAZ2NWYI-YdrZEB70jJjzQw_wBVqZO2Wa-YX5c8x2MqJwih8sWJBMCqE8wQZXbO0lrraUk6qaTQQEchyHoUzlD=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.octaring"
-  },
-  {
-    "appname": "Octagon - Icon Pack",
-    "appdev": "GomoTheGom",
-    "appprice": "$1.49",
-    "apprating": "4.2",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/Vh-TIatWkIC0oXH8z9UHo-LD2QD-2eifFvGhlPOpERmifR-SVR0GG19tL1rS3zV-DvtKgoFU4rHGxcjQcO3ldsGyxT9Y5eFGcr1Cen57Lsw6_IF9=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.octagon"
-  },
-  {
-    "appname": "Sora Blue - Icon Pack",
-    "appdev": "Panoto Gomo",
-    "appprice": "$0.99",
-    "apprating": "4.9",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/ctzWlnI870ci6v4NQsnVW5M-hKCXdglUt4dwmS7Duhf2K0a10YoU5ozkzb1qM2Xynhkw5HqYh1NvugMESLdQFL_JJTzMjjhptD-CNX20oA-Twklj=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.bluetr"
-  },
-  {
-    "appname": "Mikan Orange - Icon Pack",
-    "appdev": "Panoto Gomo",
-    "appprice": "$0.99",
-    "apprating": "4.8",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/iouc84DMQ9qPPmJQf-HUvrCG-S9iABl6wvpo8m5UyOEeZ7CJEHrgB5YEWOjzc7od7m0iwPJW-dmMxyVwcdkR8ZjaYlVVi0AaG1rjlpyf4hx2FN_a=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.orangetr"
-  },
-  {
-    "appname": "ATHLETIC Digital Watch Face",
-    "appdev": "LIBERTY WATCH FACES™",
-    "appprice": "$0.79",
-    "apprating": "0.0",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/LMgOaw33gfLPspslPSMsV1D5m7FqJTieEUfyVRa7Q2pVgOAT07L0FTeL5Wrz3EqKyuHk-Nh1iWmcDJWcdpBoxX_PkFT5FkB6i9UOSfh8T-uUYb0=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.athleticdigital"
-  },
-  {
-    "appname": "PIXEL INSTINCT 3 Watch Face",
-    "appdev": "LIBERTY WATCH FACES™",
-    "appprice": "$0.79",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/OEBQW9aXIrW5IgLOxkm0yeOm2hQl9Rx2Dg2ohOuiE3_3RPhwG7Ej8unmcGZKQdIT8o9P4mHQVzhbGZAf52BAvwAPP1F3FTwJt6w0umrgwTtw9354=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.pixelinstinct3"
-  },
-  {
-    "appname": "ODYSSEY Digital Watch Face",
-    "appdev": "LIBERTY WATCH FACES™",
-    "appprice": "$0.79",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/PW3w_fEkRPGGIZpkElPWFQW9ZWm6iEVoMDMHPWxhPHFp8WNHrGz9rYh--bG6gACm2X84CE9IEOk64vtkJSuhFfELx2LJoEsL8KRSZwQTq-JB0X_V=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.odysseydigital"
   }
 ]
