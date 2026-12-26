@@ -1,5 +1,35 @@
 [
   {
+    "appname": "1MB: 100 Games",
+    "appdev": "AhmetEmre",
+    "appprice": "$0.99",
+    "apprating": "0.0",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/9SKPsNLXbNT0Bn187mbPZjU13iriarcSNIotzJJATbpsl2hzZ0bNrFoVXrxxQ9BDoiG6qDEaNlk_lqD-vQ7KCykipdnFNJ726qGGRGentn7D_VrE=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.basitce.threemb"
+  },
+  {
+    "appname": "ULTRA REALISTIC grass sim",
+    "appdev": "AhmetEmre",
+    "appprice": "$0.99",
+    "apprating": "4.2",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/BATOPCLBfEGSXA9YGxQjmFkuV3Mmnek7CrZRz-vj6oPZdava-qf3v8HHiBOQ4wUl45aehI7PSBqenw2sB5iGKYOObbTI6EbM29gYXjRtuXXeEJdZ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.basitce.otsim"
+  },
+  {
+    "appname": "Clear Wave - Water Eject Pro",
+    "appdev": "Appchi",
+    "appprice": "$2.49",
+    "apprating": "4.4",
+    "appdownloads": "100K",
+    "appurl": "https://lh3.googleusercontent.com/4K0xIzfCuaVz7uZ_kaQqdoqxMTlZH2ZXepdocikgf_WdKz0YPxGeIcLVFOGSzJgzQG9Yt--DVfRrt2d7acgJMGR0hzOhZRxAxE9P-s4sNkX4KGg=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=speaker.cleaner.remove.water.eject.fix.sound"
+  },
+  {
     "appname": "PDF Reader & Editor PRO",
     "appdev": "Apps360 Team",
     "appprice": "$9.99",
@@ -368,35 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/xJyohh7zKW9XUnIKQuHCqlL0r9ciD3gmLsbwxdRpq-GBcgyx3zq7NMUTCzyhvphRN8kjhq8tCbfvFcPIV-CAnk9ADhF_mHK6A6B9zsrurpQLHC7O=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rw_115"
-  },
-  {
-    "appname": "HD Video Live Wallpapers",
-    "appdev": "Neelam Govind Bhanushali",
-    "appprice": "$0.99",
-    "apprating": "3.7",
-    "appdownloads": "50K",
-    "appurl": "https://lh3.googleusercontent.com/VLfsF-zo1llxMH5Jexz0ntVYouMZUv-rJDRKMh1HJStIkRpzo8tXBvhi78_ROu56xBBEJSIRMRvtMbxdRjY8Brngzl8sUOl4uQ=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.light.videogallery"
-  },
-  {
-    "appname": "Battery Widget",
-    "appdev": "yuandroid",
-    "appprice": "$0.99",
-    "apprating": "4.2",
-    "appdownloads": "50K",
-    "appurl": "https://lh3.googleusercontent.com/HNV5ZHe75ebBzY0ggc1iQ10oQRVCpdX3bmp8zt-MU2sJUEldSlhDzSxLoOYYG-zoe56fJfKgnCEd5nBeuKJOD5akgtlNVKZZiQ=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.yuandroid.Battery.Widget"
-  },
-  {
-    "appname": "Truth Or Dare Pro",
-    "appdev": "TRYONI ARTS",
-    "appprice": "$0.99",
-    "apprating": "4.3",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/DEgpu4Bm-WJ2j6qVFE9BGD4FxL3W5rvoYXzm118-QLu1HJE24cuiYm7T8O2zyODybGxHm7QfB_D7KZjf3BzXtEFI1WvYiFtniYtPb-N6JvbioCn_=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.tryoniarts.truthordare.noads"
   }
 ]
