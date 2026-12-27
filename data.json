@@ -1,5 +1,35 @@
 [
   {
+    "appname": "Fit OLED: Watch face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.49",
+    "apprating": "4.8",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/vFXoiZnrXB67LExTl2AJ1q1jl1PiFCIfnu8jxktBzHmttFJ07YhSeoZgNeHVuRyWV84HhgnWyXZcP0uns7ZzUeu57INPSRfaqK9W25MIFu_8zR0=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.fitoled"
+  },
+  {
+    "appname": "Rugged Watch Face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.49",
+    "apprating": "4.1",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/C97V1sAdDiFNWnLdBOf3M95lZT0u69zWcpI4IKUA-GWWToq-W-EsZNTvmW4rCbHTwc6EPG9Ogdd6MkOv4EDBB5Pi5pTGoLcWhU2P9gaMpyO4gFGV=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.rugged"
+  },
+  {
+    "appname": "Progress Watch face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$0.99",
+    "apprating": "4.2",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/7-gnPknRPabPN3GnvbDkZjL2YAq8LjHAmCp76lSRkowTj6WI1TrrjRW_STBEoAJZB1kLniQsWkmN3keqr3Daur95rDP6SpuGj4vU8ycHhYBTLiI=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.progress"
+  },
+  {
     "appname": "1MB: 100 Games",
     "appdev": "AhmetEmre",
     "appprice": "$0.99",
@@ -368,35 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/C4XP2xKJWYMR9teChKsoEQh_U_X0TtnWeqi2VL3OepBXjpnSXGhA5HEjhTP-sssJcSW2sBN9bdy1R11D9didOvx-bMpq29tuOwV0XLE4v9yJJT4=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ballozi.supro.watchface"
-  },
-  {
-    "appname": "Ballozi OPTIM Hybrid Analog",
-    "appdev": "BALLOZI Watch Faces",
-    "appprice": "$1.89",
-    "apprating": "5.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/rbAPmI82VIvTLhFx8jmFxtiNSumSC9xAzRrXfqMQZwf5RLS63_pCAPjusMnm2xJuLEk_iWAjGkncR3L3hD5t7Kw3CPUUXTmPynBDCjgS5zhc7Lw1DA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ballozi.optim.watchface"
-  },
-  {
-    "appname": "Smart navigation bar - navbar",
-    "appdev": "Neelam Govind Bhanushali",
-    "appprice": "$0.99",
-    "apprating": "4.1",
-    "appdownloads": "50K",
-    "appurl": "https://lh3.googleusercontent.com/inpgHbbqT-hhp-Hm9OijK7rYmwGNjRAq7CIaX6zqS0qRXcevFwoSssJAy7SBmlcztwsEmH9VcwmK_8wbhxBqKTERAxKVxe7YFaMz=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.bhanu.smartnavbar"
-  },
-  {
-    "appname": "RW115 Minimal Digital AMOLED",
-    "appdev": "rens watchfaces",
-    "appprice": "$1.39",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/xJyohh7zKW9XUnIKQuHCqlL0r9ciD3gmLsbwxdRpq-GBcgyx3zq7NMUTCzyhvphRN8kjhq8tCbfvFcPIV-CAnk9ADhF_mHK6A6B9zsrurpQLHC7O=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rw_115"
   }
 ]
