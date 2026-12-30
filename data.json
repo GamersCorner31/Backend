@@ -1,5 +1,85 @@
 [
   {
+    "appname": "Circle Jump",
+    "appdev": "UnknownProjectX",
+    "appprice": "$3.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/k3ILmxT_u82mB8LaqknOT_IISQDSmg8dgH7XdRLmLqQL-d7SIsHWrg8tDWf6N5_ycgY_xXMBwTh_BnC3wXYxvclcztpOyEqdnOBe8OqhZIHoWnc=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.unknownprojectx.circlejump.r"
+  },
+  {
+    "appname": "Big Ben Bonger PLUS",
+    "appdev": "UMike Apps : Real Apps filling Real Needs",
+    "appprice": "$1.99",
+    "apprating": "3.9",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/thj54EMVRy5Va25c5_fr9_wI2sKpd9LJmE_4vxcmI2YkR16H3q3jX5q8vp5Zc7q3GS0roFXPQjqIs-J3Fc1pj2D8mh6nxNYxZzY0VXZO_xGyJEMkUg=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.phonegap.bigbenplus"
+  },
+  {
+    "appname": "Material 4: Watch face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$0.99",
+    "apprating": "3.9",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/Kpxx__6Me-bnXI165tDRnAjUKqrdGzjZZX9V78KUMOlGDVIznlE38tbo0YUsjZnhnFLN-oIl_YGpFauy8HiKUR8tJ0x3OD17XZPSKZYBPi0DSNQHrg=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.material4"
+  },
+  {
+    "appname": "Frontier 2 Watch Face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.79",
+    "apprating": "4.7",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/VByiO3Vgni3cZLxaUtB7pTEW4Xf7fJBwcdfSvIUDfH7dgQzoK4XUaBl6u9tzALEfSxulTkoEovURgTjaCW57_gYY8NXqtvixB9yQh35FyublvTAIfg=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.frontier2"
+  },
+  {
+    "appname": "MNML Analog: Watch face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$0.99",
+    "apprating": "5.0",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/qqNBSaFazPnffFp5QeQWcUnmR3elg084BvkAS7Z1Wy9nwJQRw6tWMYmPEZmBTjeYpeO3mInqK90gcuvO8DXEwM435b07BCQJoOwwa8Lrdz7CQTz4=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.mnmlanalog"
+  },
+  {
+    "appname": "TACT Q: Watch face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.49",
+    "apprating": "4.6",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/6ieqB5UupyUfzmHHFd0BWWQNrMXVBE7HgpRmHrSptuetQ4e0oL7zfwUAArZCjovYTPdl5juZzob2Th0OBAYIw1GokDo6aqSZCRygmgXCoEZvnwGG=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.tactq"
+  },
+  {
+    "appname": "Widgets Watch Face",
+    "appdev": "amoledwatchfaces™",
+    "appprice": "$1.49",
+    "apprating": "4.5",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/9KBNyPU2Bo1NAItC9qkJr3kLc8SXRbBmZiFNKo71PUg6Y7ziUpvwWtj2yJs2UBMXUrvlAwjgSDcMbNyibi2xcQsnVzCSA0sLdKbugCTmgIwlgNMjbA=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.widgets1"
+  },
+  {
+    "appname": "Sweet Treat Tiles",
+    "appdev": "Gamezilla",
+    "appprice": "$0.79",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/iPw7a78MBhWFqWM-CCa8NLm18Hc-SMLZYeUrKzGehGMpCRkH5pH0QXb6xf7Iq6Jy65we81OVI036DdcRnoBMFXfGwndy8gIdNp1_vpYo0WDd9y_V=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gamezilla.sweettreats.tilesortgame"
+  },
+  {
     "appname": "Live or Die 1: Survival Pro",
     "appdev": "Sealcat LLC",
     "appprice": "$0.99",
@@ -318,85 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/vFXoiZnrXB67LExTl2AJ1q1jl1PiFCIfnu8jxktBzHmttFJ07YhSeoZgNeHVuRyWV84HhgnWyXZcP0uns7ZzUeu57INPSRfaqK9W25MIFu_8zR0=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.fitoled"
-  },
-  {
-    "appname": "Rugged Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.49",
-    "apprating": "4.1",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/C97V1sAdDiFNWnLdBOf3M95lZT0u69zWcpI4IKUA-GWWToq-W-EsZNTvmW4rCbHTwc6EPG9Ogdd6MkOv4EDBB5Pi5pTGoLcWhU2P9gaMpyO4gFGV=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.rugged"
-  },
-  {
-    "appname": "Progress Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$0.99",
-    "apprating": "4.2",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/7-gnPknRPabPN3GnvbDkZjL2YAq8LjHAmCp76lSRkowTj6WI1TrrjRW_STBEoAJZB1kLniQsWkmN3keqr3Daur95rDP6SpuGj4vU8ycHhYBTLiI=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.progress"
-  },
-  {
-    "appname": "1MB: 100 Games",
-    "appdev": "AhmetEmre",
-    "appprice": "$0.99",
-    "apprating": "0.0",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/9SKPsNLXbNT0Bn187mbPZjU13iriarcSNIotzJJATbpsl2hzZ0bNrFoVXrxxQ9BDoiG6qDEaNlk_lqD-vQ7KCykipdnFNJ726qGGRGentn7D_VrE=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.basitce.threemb"
-  },
-  {
-    "appname": "ULTRA REALISTIC grass sim",
-    "appdev": "AhmetEmre",
-    "appprice": "$0.99",
-    "apprating": "4.2",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/BATOPCLBfEGSXA9YGxQjmFkuV3Mmnek7CrZRz-vj6oPZdava-qf3v8HHiBOQ4wUl45aehI7PSBqenw2sB5iGKYOObbTI6EbM29gYXjRtuXXeEJdZ=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.basitce.otsim"
-  },
-  {
-    "appname": "Clear Wave - Water Eject Pro",
-    "appdev": "Appchi",
-    "appprice": "$2.49",
-    "apprating": "4.4",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/4K0xIzfCuaVz7uZ_kaQqdoqxMTlZH2ZXepdocikgf_WdKz0YPxGeIcLVFOGSzJgzQG9Yt--DVfRrt2d7acgJMGR0hzOhZRxAxE9P-s4sNkX4KGg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=speaker.cleaner.remove.water.eject.fix.sound"
-  },
-  {
-    "appname": "PDF Reader & Editor PRO",
-    "appdev": "Apps360 Team",
-    "appprice": "$9.99",
-    "apprating": "4.7",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/qKDsVgFEydvlNjYTCEfKHIyGlDiU2b1c7G97AcV2UBsrLosTnLjp8AAUR4fFtLVGA5gl3qKmEzkWIDowvhYXyG8pFHTblOAHXzXEebD1azRdaqw1=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pdf.reader.editor.viewer.pro"
-  },
-  {
-    "appname": "Grow Zombie VIP : Merge Zombie",
-    "appdev": "pixelstar",
-    "appprice": "$1.99",
-    "apprating": "3.9",
-    "appdownloads": "1M",
-    "appurl": "https://lh3.googleusercontent.com/HGdkQr4B7fls9OsF9bIs9JbTi9re4dkX0584gxzuufRSoyJ-fSs3wM2LlrVKKdb7mi1ehYsCGstQMcQnjN4xX9iW8UakKnUxpxpI=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pixelstar.GrowZombiesVIP"
-  },
-  {
-    "appname": "DADAM45: Graphic Watch Face",
-    "appdev": "DADAM Watch Faces",
-    "appprice": "$0.99",
-    "apprating": "3.9",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/qBkP9FQbn9W3AAnSp8Auarvorf2FHDzCcEPLnSXrpqlM7l_8ULvq7yLd3CDLfl40BJHLdl_Ok7m23KAuBBH4AwnYwkYK87EGB3EqwjtD3gKtn-I=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam45"
   }
 ]
