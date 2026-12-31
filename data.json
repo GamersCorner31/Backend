@@ -1,5 +1,45 @@
 [
   {
+    "appname": "Find Those Words PRO",
+    "appdev": "LittleBigPlay",
+    "appprice": "$0.49",
+    "apprating": "4.0",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/K26CTjc40BRRwWIMdDVc1ExMvhCHTIGqzEwPVFjH1ft85NEEhcT5pMB_3lFggG28e667YIA_wIufsqF92sOn2UqWBlUJrty4zM0=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.pro.findthosewords"
+  },
+  {
+    "appname": "Ballozi GLANZ Watch Face",
+    "appdev": "BALLOZI Watch Faces",
+    "appprice": "$1.89",
+    "apprating": "4.6",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/mQiICMjBl9swRs9zD6rkDoYfLw1H3G13dNRUEhQWTu7OC-Dm_Lr4M6BblWnVmmjnQCye_PemyCLwpQtoc1QMfD9x23d113zuV7lgoTD8L82ggLE=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ballozi.glanz.watchface"
+  },
+  {
+    "appname": "Cardinal Chains",
+    "appdev": "Daniel Nora",
+    "appprice": "$2.99",
+    "apprating": "4.9",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/duJUHJgSMI1QJGhoMFvv5wPj07Xl-TbmKvnNtocyLP3sRxLq_IpJeHo2VBoCETY963-MLo6SxIabkSpFewKMgYIUsy5yvw25q6c=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.danijmn.cardinalchains"
+  },
+  {
+    "appname": "Florescue",
+    "appdev": "Gimdeka",
+    "appprice": "$0.99",
+    "apprating": "3.8",
+    "appdownloads": "100",
+    "appurl": "https://lh3.googleusercontent.com/4r8GBylntMXsHA1-IJ1D2_e3j3-7D8L5sp8xv8-xsD0JxevG774eMqhUZ3Pq7uukrHUDyWuipxhY9DhcaLUuHrV9c-VyXiMbK0G5KbJxS3RAZnTB=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.Gimdeka.Florescue"
+  },
+  {
     "appname": "Word Arcadia: Word Search Game",
     "appdev": "PlayTake Studios",
     "appprice": "$2.99",
@@ -358,45 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/vgCbHhaF46sI94NcNOh6WgBmKc1hOarKJf1kt9Cl_opVza13A6dSYCJiaGw0BeEmJAn-VFIGEq1ucSNtYvBN5bq2EtVEvoPda2owmR8l9sjHPUUokQ=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.gemjam.police.department.tycoon.pro.idle.prison.cops.station.officer.simulator.games"
-  },
-  {
-    "appname": "Burning Sky VIP",
-    "appdev": "SHMUP Games",
-    "appprice": "$1.99",
-    "apprating": "3.9",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/PS_lh8cMbL4fdW6FtIeSbT1k6gGpRQUd_2ZR20-7m5WWQ75bP9qh1C8H8q6Ywi9MF445p8yqB6YFqrs-AMdp8UySEf9R2_XIlm6POPsFcZK79K8=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.livezen.BurningSky.vip"
-  },
-  {
-    "appname": "Monster Killer Pro - Shooter",
-    "appdev": "Gem Jam",
-    "appprice": "$0.99",
-    "apprating": "3.8",
-    "appdownloads": "500K",
-    "appurl": "https://lh3.googleusercontent.com/-BKYD50JwPkN2HLOzbjOKn43mSrRPbLP1IemBqalaUTc24UXZoF3MXyiN8LLvxzR99vERw-kKCLuCF8rvD0eAYckm2_aAL2nJg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pgstudio.bowmasters.rpg.shooting.monster"
-  },
-  {
-    "appname": "Honey - Yellow icon pack",
-    "appdev": "Panoto Gomo",
-    "appprice": "$0.99",
-    "apprating": "4.7",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/pTF3hshsmZrFsquoIFAfYOyvlELlHCG2NEOcnQF5h9nrZet81qZPtUlzIk9_X365dephwY4akLJyyFgDwp4RMmJMNxh6iBscCCMhfTbM7o2nauN_eg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.olyyellow"
-  },
-  {
-    "appname": "SunLine - Yellow Icon Pack",
-    "appdev": "Panoto Gomo",
-    "appprice": "$0.99",
-    "apprating": "4.8",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/TOgIzetAfKA-5t1r0u_phrmFYFa7T9UgI57wtrX7DcUsVd_1ilN31QpKaHvl89yV8g6cpGYyy5t_V6SFao72qDWEwwJ82NDFwzs6C1UnjjH0KKs=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.panotogomo.lbyellow"
   }
 ]
