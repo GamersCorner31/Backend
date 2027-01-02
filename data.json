@@ -1,5 +1,25 @@
 [
   {
+    "appname": "Shortcut Manager: App Launcher",
+    "appdev": "Neelam Govind Bhanushali",
+    "appprice": "$0.99",
+    "apprating": "3.8",
+    "appdownloads": "50K",
+    "appurl": "https://lh3.googleusercontent.com/G6zpqRABxuFha-nn9tOJCEYASTZ9LOcQYwuiCt1YVW5YV9OYFlZTmW3LaiwHFx2ZzGFvgI10fOEnIeYtlON9umvB4RbYIM3BJGc=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.bhanu.simpleshortcutmaker"
+  },
+  {
+    "appname": "Mini Crossword - Word Fun!",
+    "appdev": "Eggies",
+    "appprice": "$2.49",
+    "apprating": "0.0",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/rOm_dx3jXht8DgE6ZTwVE7LBd-i7RWRSYZLT5FZ6swdGXtOW6fEMmdvv8JHERsj4-Ik4R34319-eUsvwXFiAEdvLTwVn2LvPPB1pRaPVTOwWFk4=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.eggies.minicrossword"
+  },
+  {
     "appname": "Chess Position Scanner",
     "appdev": "Metatrans Apps",
     "appprice": "$4.99",
@@ -378,25 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/3I2hrZFAz12DT-N00Ui1Ix0R_gbHRY_nmeyXeJ68xIev5VQ_pbu1dD0yyH8zFyGqD5BbqAU0Bnq-JgH0ALSY9E-ewA6MQ67zgyX0zbSI8hzIaWLUjQ=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.playtake.games.word.puzzle.prime"
-  },
-  {
-    "appname": "Word Connect: Crossword",
-    "appdev": "A.V.A - Smart Games",
-    "appprice": "$2.99",
-    "apprating": "4.4",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/l4L9HFfosFDBsIqrtMoh9fH9yCLsnH4NoXgeqAzKiFdDbE8A2t2PGz2EyICDKcy_dNAtS3R1BRBuDuXW1A0cQMtoJZ7w_mb_ozEAHebU_gw8-bc3=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.crossword.brain.wordgame.puzzle.board.en"
-  },
-  {
-    "appname": "ML2U 268 Watch Face",
-    "appdev": "ML2U",
-    "appprice": "$1.59",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/BQkonxAfpJQndTpPaXft1MAhqWJB8N-mmE-gmaUApMPyw5Ylb1hpIBYJq9APJYE2Z_VdbaU4f1pCZzf9cO01-uuxNLnD1iXUooK91eYkelr7wsBl=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u268"
   }
 ]
