@@ -1,5 +1,135 @@
 [
   {
+    "appname": "Chess Position Scanner",
+    "appdev": "Metatrans Apps",
+    "appprice": "$4.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/32t4SvWSFcX8EmtqHhbrH27uXZVR6tL-s0lGiQSFKyZcRlyBuALnR_WNAGLy5gmGIkmsnoEEOz4RFIvleAtajqv6KTuuNLGxLbOagW3YxmsehgNJyg=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.chessboardscanner.paid"
+  },
+  {
+    "appname": "Non Stop Balloons Shooter",
+    "appdev": "Metatrans Apps",
+    "appprice": "$3.99",
+    "apprating": "3.9",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/qqepIIC7bIqaB0NSiKtGf81osY8OVUDA9blj2_3wk6GIclQ1yKfmrZ6XH_3adY-LOHhoXQzLqzhM2jhwG7C8BSDga1VO-aHHR9nB9dCQkFdD5EVbcA=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.stoptheballs.paid"
+  },
+  {
+    "appname": "Gravity Force",
+    "appdev": "Metatrans Apps",
+    "appprice": "$2.49",
+    "apprating": "4.2",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/fC2emX_IttYJu1HpTuPVWaGxyWZIQgmFvw6z81U9ObF45-DYD3fCCnBbdRzJj7Cdl5LUE9zwJLodJSU56KBBOjK1JHqunm_BXZUc920QSsprCBQ=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gravityplay.paid"
+  },
+  {
+    "appname": "Stroop Effect Test",
+    "appdev": "Metatrans Apps",
+    "appprice": "$4.49",
+    "apprating": "3.5",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/ooZt7pU-6rYksl-8-AMLUfNhvN7w4pi246TtfcGPAYiSeRGixntkNAtXMwMtIwrkWq6ZfHCWBh_88HPfP7yDoya5u2Xurj5R7A=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.easycolours.paid"
+  },
+  {
+    "appname": "Kids to Grandmasters Chess",
+    "appdev": "Metatrans Apps",
+    "appprice": "$5.49",
+    "apprating": "4.3",
+    "appdownloads": "50K",
+    "appurl": "https://lh3.googleusercontent.com/nxoJCx37TtLMLDcdkAILZXu6EPoHqCbOAxwItulZJKnfaQn61LObl1huX58wMuMIJBVH6ZW2gZxBnAb-9GDr_oTcGHOIWtE_H5Q=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.chessartforkids.paid"
+  },
+  {
+    "appname": "Math Kindergarten to 4th Grade",
+    "appdev": "Metatrans Apps",
+    "appprice": "$3.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/5u49S6pmYprRlvUm_OFFK_AhFYYeOd3eA3HX7G79nAnC-j0ssYtpGC1E8z-X4x3zc1IQJ7lseD8LQp_NmAESAptvJqO_JNyrYys=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.mathforkids5.paid"
+  },
+  {
+    "appname": "GPS Map Area Measure",
+    "appdev": "SwiperyLab",
+    "appprice": "$4.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/AkHBLTN8K16WJ1KmGxWI5nmFJh9BFuQJYabER_uyRFxf_XQwdhJ2zoqWeplzZGdZU5jzUGLynJEd-XxzG7efkb78lLd5f7oILwHIsTnDrx6Jt04=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.swiperylab.mapareameasure"
+  },
+  {
+    "appname": "Memorize Prime Numbers",
+    "appdev": "UnknownProjectX",
+    "appprice": "$4.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/FwLupjbf8WgrE_Bz6ncK07Ode-s53LgJL3WuzYiqJy6zuMk5V5DZn32v57-YdY-Eou40KYpOof-RKjAUjad2H038zq5nd6lE4TlnONB6fJjGJA24=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.unknownprojectx.prime.number.r"
+  },
+  {
+    "appname": "Bagatur Chess Engine",
+    "appdev": "Metatrans Apps",
+    "appprice": "$4.49",
+    "apprating": "4.3",
+    "appdownloads": "10K",
+    "appurl": "https://lh3.googleusercontent.com/Wi4gk6iw1absxHcenhFU5sqA1cSbEJhHzmF2M_jd_xjfUG4zeCSACoF2AVvaS0bI1tP0dI_BvzntLUFoCpQ3M4u4rf_FhoPdptQJO_LsUq97z46X=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.bagaturchess.paid"
+  },
+  {
+    "appname": "Stickman Legends Offline Games",
+    "appdev": "Putaleng",
+    "appprice": "$1.99",
+    "apprating": "4.5",
+    "appdownloads": "10M",
+    "appurl": "https://lh3.googleusercontent.com/hCJvFjO03zuF7QtmRQrlZmnsJvA6NdTj4Zvp_7u9RQ6QeU8FhinXFkMBPuFMMhTS12lTSfD3MZ6_7M998Mypzy9cI_F-xrX2obIL=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.zitga.ninja.stickman.legends.shadow.wars"
+  },
+  {
+    "appname": "Pixel Blade M VIP",
+    "appdev": "pixelstar",
+    "appprice": "$1.99",
+    "apprating": "4.4",
+    "appdownloads": "1M",
+    "appurl": "https://lh3.googleusercontent.com/e_Cfcvwf9Ezcc0yg-JKLbBHq-hAW6MFaAD2ATQ8RMeif7LqKAGpEWKrTggLDDjPNCz7_tBK2P44OJX3T1QUcIED1AR0yQ7tUitA=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.pixelstar.PixelFBladeVIP"
+  },
+  {
+    "appname": "DADAM46: Graphic Hybrid Watch",
+    "appdev": "DADAM Watch Faces",
+    "appprice": "$0.99",
+    "apprating": "0.0",
+    "appdownloads": "1K",
+    "appurl": "https://lh3.googleusercontent.com/g43lc-ite7TnC8w7eeM0jc9yC2K_9KnIw1_OgqOB0zs5cHdjMhKjASEH1dIO8GdysgR2TtHBbOdgCqYAGkaWGPV4DpYQ1d-ltcXb5WzmiST9f6k_=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam46"
+  },
+  {
+    "appname": "Monster Survivors",
+    "appdev": "GameSA",
+    "appprice": "$1.49",
+    "apprating": "3.8",
+    "appdownloads": "5K",
+    "appurl": "https://lh3.googleusercontent.com/WzDVZQOwkqOyYjMZyiuLAx4-XWdHGA_J-mMpmmmCoZM_XIX8VaUE3QBCG5Wwq0XMNIrNMIMAGt3EqBEa0wucd6gAIDZiTG8EU8_eM1IU8I44yzM=s200-rp-e7",
+    "appPlatform": "Playstore",
+    "appredirecturl": "https://play.google.com/store/apps/details?id=com.GameSA.MonsterSurvivorsSA"
+  },
+  {
     "appname": "[365fun] TouchTouchPangPang",
     "appdev": "wind",
     "appprice": "$0.49",
@@ -220,16 +350,6 @@
     "appredirecturl": "https://play.google.com/store/apps/details?id=air.com.littlebigplay.games.pro.findthosewords"
   },
   {
-    "appname": "Ballozi GLANZ Watch Face",
-    "appdev": "BALLOZI Watch Faces",
-    "appprice": "$1.89",
-    "apprating": "4.6",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/mQiICMjBl9swRs9zD6rkDoYfLw1H3G13dNRUEhQWTu7OC-Dm_Lr4M6BblWnVmmjnQCye_PemyCLwpQtoc1QMfD9x23d113zuV7lgoTD8L82ggLE=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ballozi.glanz.watchface"
-  },
-  {
     "appname": "Cardinal Chains",
     "appdev": "Daniel Nora",
     "appprice": "$2.99",
@@ -278,125 +398,5 @@
     "appurl": "https://lh3.googleusercontent.com/BQkonxAfpJQndTpPaXft1MAhqWJB8N-mmE-gmaUApMPyw5Ylb1hpIBYJq9APJYE2Z_VdbaU4f1pCZzf9cO01-uuxNLnD1iXUooK91eYkelr7wsBl=s200-rp-e7",
     "appPlatform": "Playstore",
     "appredirecturl": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u268"
-  },
-  {
-    "appname": "Extreme Job Hero's Manager VIP",
-    "appdev": "Bigshot Games",
-    "appprice": "$0.99",
-    "apprating": "4.3",
-    "appdownloads": "500K",
-    "appurl": "https://lh3.googleusercontent.com/fvzUFpeB5Sc7yHve3NxWTEMBJfNa8zS9iv2svuEWGiHkkotnvfu1fFduGLukAIy5wI4FVJSuUmSVpv60qu6FkF-tuK1POk81gx-x=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.bigshotgames.hero_managervip"
-  },
-  {
-    "appname": "Circle Jump",
-    "appdev": "UnknownProjectX",
-    "appprice": "$3.99",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/k3ILmxT_u82mB8LaqknOT_IISQDSmg8dgH7XdRLmLqQL-d7SIsHWrg8tDWf6N5_ycgY_xXMBwTh_BnC3wXYxvclcztpOyEqdnOBe8OqhZIHoWnc=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.unknownprojectx.circlejump.r"
-  },
-  {
-    "appname": "Big Ben Bonger PLUS",
-    "appdev": "UMike Apps : Real Apps filling Real Needs",
-    "appprice": "$1.99",
-    "apprating": "3.9",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/thj54EMVRy5Va25c5_fr9_wI2sKpd9LJmE_4vxcmI2YkR16H3q3jX5q8vp5Zc7q3GS0roFXPQjqIs-J3Fc1pj2D8mh6nxNYxZzY0VXZO_xGyJEMkUg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.phonegap.bigbenplus"
-  },
-  {
-    "appname": "Material 4: Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$0.99",
-    "apprating": "3.9",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/Kpxx__6Me-bnXI165tDRnAjUKqrdGzjZZX9V78KUMOlGDVIznlE38tbo0YUsjZnhnFLN-oIl_YGpFauy8HiKUR8tJ0x3OD17XZPSKZYBPi0DSNQHrg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.material4"
-  },
-  {
-    "appname": "Frontier 2 Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.79",
-    "apprating": "4.7",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/VByiO3Vgni3cZLxaUtB7pTEW4Xf7fJBwcdfSvIUDfH7dgQzoK4XUaBl6u9tzALEfSxulTkoEovURgTjaCW57_gYY8NXqtvixB9yQh35FyublvTAIfg=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.frontier2"
-  },
-  {
-    "appname": "MNML Analog: Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$0.99",
-    "apprating": "5.0",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/qqNBSaFazPnffFp5QeQWcUnmR3elg084BvkAS7Z1Wy9nwJQRw6tWMYmPEZmBTjeYpeO3mInqK90gcuvO8DXEwM435b07BCQJoOwwa8Lrdz7CQTz4=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.mnmlanalog"
-  },
-  {
-    "appname": "TACT Q: Watch face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.49",
-    "apprating": "4.6",
-    "appdownloads": "5K",
-    "appurl": "https://lh3.googleusercontent.com/6ieqB5UupyUfzmHHFd0BWWQNrMXVBE7HgpRmHrSptuetQ4e0oL7zfwUAArZCjovYTPdl5juZzob2Th0OBAYIw1GokDo6aqSZCRygmgXCoEZvnwGG=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.tactq"
-  },
-  {
-    "appname": "Widgets Watch Face",
-    "appdev": "amoledwatchfaces™",
-    "appprice": "$1.49",
-    "apprating": "4.5",
-    "appdownloads": "10K",
-    "appurl": "https://lh3.googleusercontent.com/9KBNyPU2Bo1NAItC9qkJr3kLc8SXRbBmZiFNKo71PUg6Y7ziUpvwWtj2yJs2UBMXUrvlAwjgSDcMbNyibi2xcQsnVzCSA0sLdKbugCTmgIwlgNMjbA=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.widgets1"
-  },
-  {
-    "appname": "Sweet Treat Tiles",
-    "appdev": "Gamezilla",
-    "appprice": "$0.79",
-    "apprating": "0.0",
-    "appdownloads": "1K",
-    "appurl": "https://lh3.googleusercontent.com/iPw7a78MBhWFqWM-CCa8NLm18Hc-SMLZYeUrKzGehGMpCRkH5pH0QXb6xf7Iq6Jy65we81OVI036DdcRnoBMFXfGwndy8gIdNp1_vpYo0WDd9y_V=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.gamezilla.sweettreats.tilesortgame"
-  },
-  {
-    "appname": "Live or Die 1: Survival Pro",
-    "appdev": "Sealcat LLC",
-    "appprice": "$0.99",
-    "apprating": "4.0",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/Wr9f4_hrUerbR5XBvMPk_26ZvoKkh45HJsOW6Mf90q5tg-Q6HpEbdB42n06degF3zvZuIVUXi9YLAEjKJzWTSwvku6YQmhYO4xT8WT-ShxEGefg_=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.nfg.zombie.survival.games.apocalypse.rpg.open.world.adventure.shooting.action.survivor.pro"
-  },
-  {
-    "appname": "Warriors' Market Mayhem VIP :",
-    "appdev": "Cat Lab",
-    "appprice": "$0.99",
-    "apprating": "3.5",
-    "appdownloads": "500K",
-    "appurl": "https://lh3.googleusercontent.com/cQpD7PgVVjXi8S_X8vQ2P9zzeKrqGyzp6JmIef5odsAXJkHiW-zgACf_ryxjyGWJLPYpS0nyNyo96TjyfYPHJsGI7CqcUWvA4sU=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.catlab.blacksmithvip"
-  },
-  {
-    "appname": "Cooking Quest VIP : Food Wagon",
-    "appdev": "Cat Lab",
-    "appprice": "$0.99",
-    "apprating": "4.0",
-    "appdownloads": "100K",
-    "appurl": "https://lh3.googleusercontent.com/_Qw3EniSAsFRTd5Iq3cVl3f7595biVy0Usc0CggNHhiRZJJZg_aEToBreNJGcMtZJn8Pl_rnFa1PgdADSXGPmIP1Xm080bBY8uTq=s200-rp-e7",
-    "appPlatform": "Playstore",
-    "appredirecturl": "https://play.google.com/store/apps/details?id=com.catlab.cookglobalvip"
   }
 ]
